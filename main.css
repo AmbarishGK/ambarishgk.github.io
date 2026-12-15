@@ -702,9 +702,15 @@ a:hover {
   margin: 2rem 0;
 }
 
+.about-section h2,
 .about-section h3 {
   color: #3c58a6;
   margin: 0 0 .6rem;
+}
+
+.about-section h2 {
+  font-size: 1.17rem;
+  text-align: left;
 }
 
 .about-grid {
@@ -976,6 +982,7 @@ a:hover {
   color: #a3c0ff;
 }
 
+:root[data-theme="dark"] .about-section h2,
 :root[data-theme="dark"] .about-section h3 {
   color: #a3c0ff;
 }

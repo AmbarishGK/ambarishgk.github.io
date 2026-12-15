@@ -73,6 +73,8 @@
         if (document.getElementById("video-grid")) {
             setupFilters("video-filters", "video-grid");
             renderVideos("video-grid", "All");
+            var staticList = document.querySelector(".video-static");
+            if (staticList && document.getElementById("video-grid").children.length) staticList.hidden = true;
         }
     });
 })();

@@ -42,8 +42,8 @@ window.VIDEOS = [
     },
     {
         id: "sensor-fusion-lidar",
-        title: "ROS2 sensor fusion: LiDAR object detection",
-        description: "Edge ROS2 stack with MMDetection for LiDAR-based detection.",
+        title: "ROS 2 sensor fusion: LiDAR object detection",
+        description: "Edge ROS 2 stack with MMDetection for LiDAR-based detection.",
         youtubeId: "9QC_FBc9_o8",
         category: "Project Demo",
         type: "video"
@@ -58,7 +58,7 @@ window.VIDEOS = [
     },
     {
         id: "g1-hand",
-        title: "Unitree G1 dextrous hand",
+        title: "Unitree G1 dexterous hand",
         description: "A short from working with the G1 at Toborlife.",
         youtubeId: "nDffWlxkWTA",
         category: "Humanoids",
