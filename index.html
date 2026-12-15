@@ -322,6 +322,38 @@
     :root[data-theme="dark"] .now-section p {
       color: #bbb
     }
+
+    /* Robot Lab feature card above Selected work */
+    .lab-feature {
+      max-width: 1100px;
+      margin: 0 auto 1rem;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 1.4rem;
+      align-items: center
+    }
+
+    .lab-feature .card-media {
+      margin: -1rem 0 -1rem -1.1rem;
+      border-radius: 14px 0 0 14px;
+      align-self: stretch
+    }
+
+    .lab-feature .button {
+      margin-top: .4rem
+    }
+
+    @media (max-width: 760px) {
+      .lab-feature {
+        grid-template-columns: 1fr;
+        gap: 0
+      }
+
+      .lab-feature .card-media {
+        margin: -1rem -1.1rem .9rem;
+        border-radius: 14px 14px 0 0
+      }
+    }
   </style>
 
   <!-- FAB fallback -->
@@ -527,6 +559,17 @@
 
     <section class="section fade-up">
       <h2>Selected work</h2>
+      <article class="card lab-feature">
+        <div class="card-media">
+          <img src="assets/img/projects/lab.webp" alt="Unitree G1 humanoid, Unitree Go2 robot dog and SO-101 robot arm from the Robot Lab" width="960" height="540" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <h3>Robot Lab</h3>
+          <p>34 real robots you can move in your browser: arms, robot dogs, humanoids and hands. Turn each joint, play motions, or drive them with a game controller. Nothing to install.</p>
+          <p class="tech">three.js · URDF · MuJoCo Menagerie · JavaScript</p>
+          <a class="button" href="/lab/" data-goatcounter-click="lab" data-umami-event="lab-click">Open the lab</a>
+        </div>
+      </article>
       <div class="grid cards">
         <article class="card">
           <div class="card-media">
