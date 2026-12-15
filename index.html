@@ -340,6 +340,120 @@
       color: #bbb
     }
 
+    /* Hero: role line and main actions */
+    .role-line {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: #3c58a6;
+      margin: 0 0 .6rem
+    }
+
+    .role-line a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px
+    }
+
+    :root[data-theme="dark"] .role-line {
+      color: #8bb8ff
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      justify-content: center;
+      margin: .9rem 0 .4rem
+    }
+
+    .hero-ctas .button {
+      padding: .55rem 1rem;
+      border: 2px solid #3c58a6
+    }
+
+    /* Proof of work */
+    .proof {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem
+    }
+
+    .proof li {
+      display: flex;
+      flex-direction: column;
+      gap: .25rem;
+      background: #fff;
+      border-radius: 14px;
+      padding: 1rem 1.1rem;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, .06)
+    }
+
+    .proof-kind {
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: #3c58a6
+    }
+
+    .proof strong {
+      font-size: 1.08rem
+    }
+
+    .proof span:not(.proof-kind) {
+      font-size: .92rem;
+      color: #555;
+      flex: 1
+    }
+
+    .proof a {
+      margin-top: .4rem;
+      font-weight: 600;
+      color: #3c58a6
+    }
+
+    .proof a::after {
+      content: " \2192"
+    }
+
+    :root[data-theme="dark"] .proof li {
+      background: #1c1e24
+    }
+
+    :root[data-theme="dark"] .proof-kind,
+    :root[data-theme="dark"] .proof a {
+      color: #8bb8ff
+    }
+
+    :root[data-theme="dark"] .proof span:not(.proof-kind) {
+      color: #bbb
+    }
+
+    @media (max-width: 900px) {
+      .proof {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media (max-width: 560px) {
+      .proof {
+        grid-template-columns: 1fr
+      }
+    }
+
+    /* Currently working on: short list */
+    .now-list {
+      display: inline-block;
+      text-align: left;
+      margin: .2rem auto .6rem;
+      padding-left: 1.2rem;
+      font-size: .95rem
+    }
+
     /* Highlights strip */
     .highlights {
       list-style: none;
@@ -528,24 +642,78 @@
       <div class="intro">
         <h1>Hey, I'm Ambarish</h1>
         <p class="tagline" style="font-size:.95rem;margin:.2rem 0 .5rem;">Ambarish Govindarajulu Kaliamurthi</p>
+        <p class="role-line">Robotics Engineer at <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a>. Humanoid robots, physical AI and perception.</p>
+        <p class="tagline">I wanted to work on machines that move through a room, not only through a dataset. That's why I spend my time on humanoids and perception.</p>
+        <p class="hero-ctas">
+          <a class="button" href="assets/Ambarish_Resume.pdf" data-umami-event="resume-download" target="_blank" rel="noopener" data-goatcounter-click="resume">Resume (PDF)</a>
+          <a class="button button-outline" href="/lab/" data-goatcounter-click="lab-hero" data-umami-event="lab-click">Try my Robot Lab</a>
+          <a class="button button-outline" href="#proof">See proof of work</a>
+        </p>
         <p class="links">
           <a href="https://github.com/AmbarishGK" target="_blank" rel="noopener" data-goatcounter-click="github">GitHub</a>
           <a href="https://scholar.google.com/citations?user=sLWrPEAAAAAJ" target="_blank" rel="noopener" data-goatcounter-click="scholar" data-umami-event="scholar-click">Scholar</a>
           <a href="https://www.linkedin.com/in/ambarishgk/" target="_blank" rel="noopener" data-goatcounter-click="linkedin" data-umami-event="linkedin-click">LinkedIn</a>
           <a href="https://www.youtube.com/@AmbarishGK" target="_blank" rel="noopener" data-goatcounter-click="youtube">YouTube</a>
           <a href="https://medium.com/@Ambarishgk" target="_blank" rel="noopener">Medium</a>
-          <a href="assets/Ambarish_Resume.pdf" data-umami-event="resume-download" target="_blank" rel="noopener" data-goatcounter-click="resume">Resume</a>
         </p>
-        <p class="tagline">I wanted to work on machines that move through a room, not only through a dataset. That's why I spend my time on humanoids and perception.</p>
-        <p class="meta-line">Robotics Engineer @ <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a> · M.S. Computer Engineering, SJSU · <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral" data-umami-event="arxiv-click">IEEE IMC 2026</a></p>
+        <p class="meta-line">M.S. Computer Engineering, SJSU · MoRAL paper at <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral" data-umami-event="arxiv-click">IEEE IMC 2026</a></p>
         <p class="work-auth">Authorized to work in the US. Open to robotics roles.</p>
       </div>
+    </section>
+
+    <section class="section" id="proof" aria-labelledby="proof-title">
+      <h2 id="proof-title">Proof of work</h2>
+      <p class="page-intro">Things you can open and check for yourself.</p>
+      <ul class="proof">
+        <li>
+          <span class="proof-kind">Paper</span>
+          <strong>MoRAL, IEEE IMC 2026</strong>
+          <span>Presented in Fukuoka. Co-author: Dr. Kaikai Liu, SJSU.</span>
+          <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral" data-umami-event="arxiv-click">Read on arXiv</a>
+        </li>
+        <li>
+          <span class="proof-kind">Live demo</span>
+          <strong>Robot Lab</strong>
+          <span>34 real robot models you can move in your browser. I built it.</span>
+          <a href="/lab/" data-goatcounter-click="lab-proof" data-umami-event="lab-click">Open the lab</a>
+        </li>
+        <li>
+          <span class="proof-kind">Open source</span>
+          <strong>Code on GitHub</strong>
+          <span>The lab, a PS5 controller ROS 2 wrapper, Isaac ROS notes, LiDAR calibration and more.</span>
+          <a href="https://github.com/AmbarishGK" target="_blank" rel="noopener" data-goatcounter-click="github">See my repos</a>
+        </li>
+        <li>
+          <span class="proof-kind">Teaching</span>
+          <strong>Free ROS 2 course</strong>
+          <span>From first node to Nav2, Gazebo and Jetson vision. Students clone and follow along.</span>
+          <a href="https://ambarishgk.github.io/ROS2-Tutorial/" target="_blank" rel="noopener" data-goatcounter-click="ros2-course">Open the course</a>
+        </li>
+        <li>
+          <span class="proof-kind">Videos</span>
+          <strong>Robotics tutorials</strong>
+          <span>Isaac Sim, Cosmos, Jetson, sensor fusion and LeRobot, step by step.</span>
+          <a href="videos.html">Watch the videos</a>
+        </li>
+        <li>
+          <span class="proof-kind">Writing</span>
+          <strong>Articles on Medium</strong>
+          <span>A 3-part Isaac ROS on Jetson guide, world models and bird's-eye view.</span>
+          <a href="blog.html">Read the articles</a>
+        </li>
+      </ul>
     </section>
 
     <section class="section fade-up">
       <div class="now-section">
         <div class="now-badge">Currently working on</div>
-        <p>At Toborlife I help design the full loop on Unitree G1 and Go2: teleop and data collection, training VLAs (Isaac GR00T N1.7, Cosmos Reason 2 and Cosmos 3), and running them on Jetson Thor/AGX. I care about real-time latency, and about keeping the stack in line with current research and how the industry actually ships. The aim is a platform so more people can do this end to end, not only the few who already know every step.</p>
+        <p>At Toborlife I help design the full loop on Unitree G1 and Go2:</p>
+        <ul class="now-list">
+          <li>Teleop and data collection on the robots</li>
+          <li>Training VLAs with Isaac GR00T N1.7, Cosmos Reason 2 and Cosmos 3</li>
+          <li>Running them on Jetson Thor and AGX, with a close eye on real-time latency</li>
+        </ul>
+        <p>The aim is a platform so more people can do this end to end, not only the few who already know every step.</p>
       </div>
       <figure class="work-photo">
         <picture>
@@ -608,45 +776,6 @@
       <p class="more"><a class="button" href="experience.html">Full experience</a></p>
     </section>
 
-    <section class="section fade-up" id="skills">
-      <h2>Skills</h2>
-      <dl class="skill-groups">
-        <div class="skill-group">
-          <dt>Physical AI</dt>
-          <dd class="chips">
-            <span>Isaac GR00T N1.7</span>
-            <span>Cosmos Reason 2</span>
-            <span>Cosmos 3</span>
-            <span>π0</span>
-            <span>Isaac Teleop</span>
-            <span>Gear Sonic</span>
-          </dd>
-        </div>
-        <div class="skill-group">
-          <dt>Robots and edge</dt>
-          <dd class="chips">
-            <span>Unitree G1</span>
-            <span>Go2</span>
-            <span>Jetson Thor</span>
-            <span>Jetson AGX</span>
-            <span>ROS 2</span>
-            <span>Isaac ROS</span>
-            <span>Isaac Sim</span>
-          </dd>
-        </div>
-        <div class="skill-group">
-          <dt>Perception</dt>
-          <dd class="chips">
-            <span>LiDAR</span>
-            <span>BEV</span>
-            <span>NVIDIA Warp</span>
-            <span>PyTorch</span>
-            <span>LoRA</span>
-          </dd>
-        </div>
-      </dl>
-    </section>
-
     <section class="section fade-up">
       <h2>Selected work</h2>
       <article class="card lab-feature">
@@ -700,6 +829,45 @@
         <a class="button" href="portfolio.html">All projects</a>
         <a class="button button-outline" href="videos.html">Watch tutorials</a>
       </p>
+    </section>
+
+    <section class="section fade-up" id="skills">
+      <h2>Skills</h2>
+      <dl class="skill-groups">
+        <div class="skill-group">
+          <dt>Physical AI</dt>
+          <dd class="chips">
+            <span>Isaac GR00T N1.7</span>
+            <span>Cosmos Reason 2</span>
+            <span>Cosmos 3</span>
+            <span>π0</span>
+            <span>Isaac Teleop</span>
+            <span>Gear Sonic</span>
+          </dd>
+        </div>
+        <div class="skill-group">
+          <dt>Robots and edge</dt>
+          <dd class="chips">
+            <span>Unitree G1</span>
+            <span>Go2</span>
+            <span>Jetson Thor</span>
+            <span>Jetson AGX</span>
+            <span>ROS 2</span>
+            <span>Isaac ROS</span>
+            <span>Isaac Sim</span>
+          </dd>
+        </div>
+        <div class="skill-group">
+          <dt>Perception</dt>
+          <dd class="chips">
+            <span>LiDAR</span>
+            <span>BEV</span>
+            <span>NVIDIA Warp</span>
+            <span>PyTorch</span>
+            <span>LoRA</span>
+          </dd>
+        </div>
+      </dl>
     </section>
 
     <div class="otw-banner" data-active="true">
