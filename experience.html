@@ -313,88 +313,129 @@
   </header>
 
   <main id="content">
-    <section class="section" id="experience">
+    <section class="section xp-page" id="experience">
       <h1>Experience</h1>
       <p class="page-intro">
-        Roles where I've shipped research prototypes, production systems, and internal tools across robotics, IoT, and
-        backend services. Authorized to work in the United States.
+        Humanoid robots at Toborlife.ai now. Before that, robotics research at SJSU, and production IoT and backend
+        software in India. Authorized to work in the United States.
+      </p>
+      <p class="page-ctas">
+        <a class="button" href="assets/Ambarish_Resume.pdf" target="_blank" rel="noopener" data-goatcounter-click="resume-experience">Resume (PDF)</a>
+        <a class="button button-outline" href="https://www.linkedin.com/in/ambarishgk/" target="_blank" rel="noopener me" data-goatcounter-click="linkedin-experience">LinkedIn</a>
       </p>
 
-      <div class="grid cards">
-        <!-- Toborlife full-time -->
-        <article class="card fade-up">
-          <h2>Robotics Engineer · <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a></h2>
-          <div class="meta">Mountain View, CA · July 2026 to present · Full-time</div>
-          <ul>
-            <li>Help design the end-to-end pipeline for Unitree G1 and Go2: teleop data collection, VLA training, and inference on Jetson Thor/AGX. Turning that into a platform so more of the team can run the loop without each person having to know every piece.</li>
-            <li>Care about real-time latency in teleop and on-robot inference. Keep the stack current with robotics research and industry practice (Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3).</li>
-            <li>Data infrastructure: synchronized camera and sensor streams as MCAP/zstd with Parquet metadata, automated S3 upload, into VLA and RL training.</li>
-            <li>Hardware across G1, Go2, Jetson Thor/AGX/Nano, Inspire and BrainCo hands, Pico XR, AIRBOT, UR6e, and Velodyne.</li>
-          </ul>
-          <div class="chipline"><span>Isaac GR00T N1.7</span><span>Cosmos Reason 2</span><span>Cosmos 3</span><span>π0</span><span>Isaac Teleop</span><span>Gear Sonic</span><span>Jetson Thor</span><span>ROS 2</span></div>
-        </article>
+      <ol class="timeline">
+        <!-- Toborlife -->
+        <li class="tl-item tl-current">
+          <article class="card tl-card fade-up">
+            <header class="tl-head">
+              <h2><a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a></h2>
+              <span class="tl-place">Mountain View, CA</span>
+            </header>
 
-        <!-- Toborlife intern -->
-        <article class="card fade-up">
-          <h2>Robotics Engineering Intern · <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a></h2>
-          <div class="meta">Mountain View, CA · Feb 2026 to May 2026</div>
-          <ul>
-            <li>Designed robot learning data infrastructure from scratch for humanoid and quadruped platforms: multimodal capture, chunked S3 upload, and annotation schema for the team to build on.</li>
-            <li>Built XR teleoperation with NVIDIA Isaac Teleop across Unitree G1, Go2, and Inspire hands. Compared ZMQ, WebRTC, and gRPC for latency.</li>
-          </ul>
-          <div class="chipline"><span>Isaac Teleop</span><span>LiveKit WebRTC</span><span>Unitree G1</span><span>Jetson</span></div>
-        </article>
+            <div class="tl-role">
+              <h3>Robotics Engineer <span class="tl-now">Now</span></h3>
+              <p class="tl-dates">July 2026 to present · Full-time</p>
+              <ul>
+                <li>Help design the end-to-end pipeline for <strong>Unitree G1 and Go2</strong>: teleop data collection, VLA training, and inference on Jetson Thor/AGX. Turning that into a platform so more of the team can run the loop without each person having to know every piece.</li>
+                <li>Care about <strong>real-time latency</strong> in teleop and on-robot inference. Keep the stack current with robotics research and industry practice (Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3).</li>
+                <li>Data infrastructure: synchronized camera and sensor streams as MCAP/zstd with Parquet metadata, automated S3 upload, into VLA and RL training.</li>
+                <li>Hardware across G1, Go2, Jetson Thor/AGX/Nano, Inspire and BrainCo hands, Pico XR, AIRBOT, UR6e, and Velodyne.</li>
+              </ul>
+              <div class="chipline"><span>Isaac GR00T N1.7</span><span>Cosmos Reason 2</span><span>Cosmos 3</span><span>π0</span><span>Isaac Teleop</span><span>Gear Sonic</span><span>Jetson Thor</span><span>ROS 2</span></div>
+            </div>
 
-        <!-- Graduate RA -->
-        <article class="card fade-up">
-          <h2>Graduate Research Assistant · <a href="https://www.sjsu.edu/researchfoundation/" target="_blank"
-              rel="noopener">SJSU Research Foundation</a></h2>
-          <div class="meta">San Jose, CA · Sep 2024 to May 2026</div>
-          <figure class="work-photo">
-            <picture>
-              <source type="image/webp"
-                srcset="assets/img/lab-demo-480.webp 480w, assets/img/lab-demo-800.webp 800w"
-                sizes="(max-width: 680px) calc(100vw - 2rem), 640px">
-              <img src="assets/img/lab-demo.jpg" width="800" height="603" alt="Explaining a 3D point-cloud visualization in the SJSU computer engineering lab" loading="lazy" decoding="async" fetchpriority="low">
-            </picture>
-            <figcaption>SJSU lab: sensor fusion and 3D mapping demo</figcaption>
-          </figure>
-          <ul>
-            <li>Built MoRAL on NVIDIA Cosmos Reason 2: first the model learns to read a bird's-eye view we render from LiDAR and radar, then it learns driving reasoning (what is approaching, whether to brake). Presented at IEEE IMC 2026 in Fukuoka. <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral">arXiv:2608.02449</a>.</li>
-            <li>Built and deployed an AMR autonomy stack (MOLA, RTAB-Map, VIO, LiDAR SLAM). Cut a 1,100ms bottleneck with NVIDIA Warp GPU kernels so obstacle avoidance held up on the real robot.</li>
-            <li>Integrated PointPillars 3D detection with LiDAR and camera fusion into a ROS 2 MoveIt navigation stack, including NVIDIA Isaac ROS on Jetson.</li>
-            <li>Built a collaborative perception pipeline merging two LiDAR streams using ICP, NDT, and RANSAC, achieving 88-92% point cloud overlap.</li>
-            <li>Managed a 50+ Jetson Orin/Nano fleet via Docker and SSH automation, achieving 90% fleet availability and reducing manual intervention by 40%.</li>
-            <li>Built teleop pipelines and <a href="videos.html">YouTube tutorials</a> enabling students to replicate the full AMR autonomy stack. Mentored lab members on ROS 2, SLAM, and sensor fusion.</li>
-          </ul>
-          <div class="chipline"><span>Cosmos Reason 2</span><span>NVIDIA Warp</span><span>Isaac ROS</span><span>Jetson</span><span>ROS 2</span><span>LiDAR</span><span>nuScenes</span></div>
-        </article>
+            <div class="tl-role">
+              <h3>Robotics Engineering Intern</h3>
+              <p class="tl-dates">Feb 2026 to May 2026</p>
+              <ul>
+                <li>Designed robot learning data infrastructure from scratch for humanoid and quadruped platforms: multimodal capture, chunked S3 upload, and annotation schema for the team to build on.</li>
+                <li>Built XR teleoperation with NVIDIA Isaac Teleop across Unitree G1, Go2, and Inspire hands. Compared ZMQ, WebRTC, and gRPC for latency.</li>
+              </ul>
+              <div class="chipline"><span>Isaac Teleop</span><span>LiveKit WebRTC</span><span>Unitree G1</span><span>Jetson</span></div>
+            </div>
+          </article>
+        </li>
+
+        <!-- SJSU -->
+        <li class="tl-item">
+          <article class="card tl-card fade-up">
+            <header class="tl-head">
+              <h2><a href="https://www.sjsu.edu/researchfoundation/" target="_blank" rel="noopener">SJSU Research Foundation</a></h2>
+              <span class="tl-place">San Jose, CA</span>
+            </header>
+
+            <div class="tl-role tl-with-photo">
+              <div>
+                <h3>Graduate Research Assistant</h3>
+                <p class="tl-dates">Sep 2024 to May 2026</p>
+                <ul>
+                  <li>Built MoRAL on NVIDIA Cosmos Reason 2: first the model learns to read a bird's-eye view we render from LiDAR and radar, then it learns driving reasoning (what is approaching, whether to brake). Presented at <strong>IEEE IMC 2026</strong> in Fukuoka. <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral">arXiv:2608.02449</a>.</li>
+                  <li>Built and deployed an AMR autonomy stack (MOLA, RTAB-Map, VIO, LiDAR SLAM). Cut a <strong>1,100ms bottleneck</strong> with NVIDIA Warp GPU kernels so obstacle avoidance held up on the real robot.</li>
+                  <li>Integrated PointPillars 3D detection with LiDAR and camera fusion into a ROS 2 MoveIt navigation stack, including NVIDIA Isaac ROS on Jetson.</li>
+                  <li>Built a collaborative perception pipeline merging two LiDAR streams using ICP, NDT, and RANSAC, achieving <strong>88-92% point cloud overlap</strong>.</li>
+                  <li>Managed a <strong>50+ Jetson Orin/Nano fleet</strong> via Docker and SSH automation, achieving 90% fleet availability and reducing manual intervention by 40%.</li>
+                  <li>Built teleop pipelines and <a href="videos.html">YouTube tutorials</a> enabling students to replicate the full AMR autonomy stack. Mentored lab members on ROS 2, SLAM, and sensor fusion.</li>
+                </ul>
+                <div class="chipline"><span>Cosmos Reason 2</span><span>NVIDIA Warp</span><span>Isaac ROS</span><span>Jetson</span><span>ROS 2</span><span>LiDAR</span><span>nuScenes</span></div>
+              </div>
+              <figure class="tl-photo">
+                <picture>
+                  <source type="image/webp"
+                    srcset="assets/img/lab-demo-480.webp 480w, assets/img/lab-demo-800.webp 800w"
+                    sizes="(max-width: 820px) calc(100vw - 4rem), 260px">
+                  <img src="assets/img/lab-demo.jpg" width="800" height="603" alt="Explaining a 3D point-cloud visualization in the SJSU computer engineering lab" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+                <figcaption>SJSU lab: sensor fusion and 3D mapping demo</figcaption>
+              </figure>
+            </div>
+          </article>
+        </li>
 
         <!-- Smarthub.ai -->
-        <article class="card fade-up">
-          <h2>Software Engineer · <a href="https://smarthub.ai" target="_blank" rel="noopener">Smarthub.ai</a></h2>
-          <div class="meta">Bengaluru, India · May 2021 to Jan 2024</div>
-          <ul>
-            <li>Led a team of 6, mentoring 4 junior engineers, managing a physical security platform across 10K+ cameras (AXIS, Avigilon, Hanwha, ONVIF) and access control systems. Primary technical contact for 3 enterprise clients across 15K+ devices, contributing to 35% revenue growth.</li>
-            <li>Trained and deployed custom YOLO object detection models on live security camera feeds, owning the full CV training pipeline from data collection to production inference. Built an async Python IoT monitoring system with 99% accuracy, reducing false downtime alerts by 87%.</li>
-            <li>Redesigned the OTA firmware upgrade pipeline using async Python and multithreading, cutting rollout time for 1K+ devices from 5 hours to 7 minutes (97% reduction). Built Python and Golang SDKs adopted by 4K+ IoT devices.</li>
-            <li>Built a 10K-client IoT simulator using Docker to stress-test cloud-edge behavior before physical deployment, catching 25+ critical race conditions.</li>
-          </ul>
-          <div class="chipline"><span>Python</span><span>Go</span><span>AsyncIO</span><span>YOLO</span><span>OpenCV</span><span>Docker</span><span>IoT</span><span>AWS</span></div>
-        </article>
+        <li class="tl-item">
+          <article class="card tl-card fade-up">
+            <header class="tl-head">
+              <h2><a href="https://smarthub.ai" target="_blank" rel="noopener">Smarthub.ai</a></h2>
+              <span class="tl-place">Bengaluru, India</span>
+            </header>
+
+            <div class="tl-role">
+              <h3>Software Engineer</h3>
+              <p class="tl-dates">May 2021 to Jan 2024</p>
+              <ul>
+                <li>Led a <strong>team of 6</strong>, mentoring 4 junior engineers, managing a physical security platform across <strong>10K+ cameras</strong> (AXIS, Avigilon, Hanwha, ONVIF) and access control systems. Primary technical contact for 3 enterprise clients across 15K+ devices, contributing to 35% revenue growth.</li>
+                <li>Trained and deployed custom YOLO object detection models on live security camera feeds, owning the full CV training pipeline from data collection to production inference. Built an async Python IoT monitoring system with 99% accuracy, reducing false downtime alerts by <strong>87%</strong>.</li>
+                <li>Redesigned the OTA firmware upgrade pipeline using async Python and multithreading, cutting rollout time for 1K+ devices from <strong>5 hours to 7 minutes</strong> (97% reduction). Built Python and Golang SDKs adopted by 4K+ IoT devices.</li>
+                <li>Built a 10K-client IoT simulator using Docker to stress-test cloud-edge behavior before physical deployment, catching <strong>25+ critical race conditions</strong>.</li>
+              </ul>
+              <div class="chipline"><span>Python</span><span>Go</span><span>AsyncIO</span><span>YOLO</span><span>OpenCV</span><span>Docker</span><span>IoT</span><span>AWS</span></div>
+            </div>
+          </article>
+        </li>
 
         <!-- Predigle -->
-        <article class="card fade-up">
-          <h2>Software Developer · <a href="https://www.crunchbase.com/organization/predigle" target="_blank"
-              rel="noopener">Predigle India Pvt Ltd</a></h2>
-          <div class="meta">Chennai, India · Sep 2020 to Apr 2021</div>
-          <ul>
-            <li>Built a B2B SaaS application called Byonic from scratch end to end, praised by customers during PoC. Worked closely with the product team using pair programming to ship features on time.</li>
-            <li>Implemented REST APIs handling over 10 million records. Migrated from raw SQL to ORM. Deployed to UAT with zero downtime. Built secure multi-tenant auth using JWT tokens.</li>
-          </ul>
-          <div class="chipline"><span>Flask</span><span>Angular</span><span>MySQL</span><span>Python</span><span>JWT</span><span>Docker</span></div>
-        </article>
-      </div>
+        <li class="tl-item">
+          <article class="card tl-card fade-up">
+            <header class="tl-head">
+              <h2><a href="https://www.crunchbase.com/organization/predigle" target="_blank" rel="noopener">Predigle India Pvt Ltd</a></h2>
+              <span class="tl-place">Chennai, India</span>
+            </header>
+
+            <div class="tl-role">
+              <h3>Software Developer</h3>
+              <p class="tl-dates">Sep 2020 to Apr 2021</p>
+              <ul>
+                <li>Built a B2B SaaS application called Byonic from scratch end to end, praised by customers during PoC. Worked closely with the product team using pair programming to ship features on time.</li>
+                <li>Implemented REST APIs handling over <strong>10 million records</strong>. Migrated from raw SQL to ORM. Deployed to UAT with zero downtime. Built secure multi-tenant auth using JWT tokens.</li>
+              </ul>
+              <div class="chipline"><span>Flask</span><span>Angular</span><span>MySQL</span><span>Python</span><span>JWT</span><span>Docker</span></div>
+            </div>
+          </article>
+        </li>
+      </ol>
+
+      <p class="more"><a class="button button-outline" href="publications.html">Publications</a> <a class="button button-outline" href="portfolio.html">Projects</a></p>
     </section>
   </main>
 
@@ -408,7 +449,7 @@
   </a>
 
   <footer class="site-footer">
-    <p>© <span id="year"></span> Ambarish G K</p>
+    <p>© <span id="year"></span> Ambarish Govindarajulu Kaliamurthi</p>
   </footer>
 
   <script src="assets/js/main.js" defer></script>
