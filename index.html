@@ -41,15 +41,18 @@
     content="Robotics Engineer at Toborlife.ai. Humanoid robots, physical AI. MoRAL presented at IEEE IMC 2026, Fukuoka. Authorized to work in the US." />
   <meta property="og:url" content="https://ambarishgk.me/" />
   <meta property="og:site_name" content="Ambarish Govindarajulu Kaliamurthi" />
-  <meta property="og:image" content="https://ambarishgk.me/assets/img/me.png" />
+  <meta property="og:image" content="https://ambarishgk.me/assets/img/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ambarish Govindarajulu Kaliamurthi, Robotics Engineer at Toborlife.ai" />
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@AmbarishGK1" />
   <meta name="twitter:title" content="Ambarish Govindarajulu Kaliamurthi | Robotics Engineer | Physical AI" />
   <meta name="twitter:description"
     content="Robotics Engineer at Toborlife.ai. Humanoid robots, physical AI. MoRAL presented at IEEE IMC 2026, Fukuoka." />
-  <meta name="twitter:image" content="https://ambarishgk.me/assets/img/me.png" />
+  <meta name="twitter:image" content="https://ambarishgk.me/assets/img/og-card.jpg" />
 
   <script type="application/ld+json">
   {
@@ -102,15 +105,29 @@
         "author": { "@type": "Person", "name": "Ambarish Govindarajulu Kaliamurthi" },
         "sourceOrganization": { "@type": "CollegeOrUniversity", "name": "San Jose State University" },
         "datePublished": "2026-05"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ambarishgk.me/#website",
+        "url": "https://ambarishgk.me/",
+        "name": "Ambarish Govindarajulu Kaliamurthi",
+        "publisher": { "@id": "https://ambarishgk.me/#person" }
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Robot Lab",
+        "url": "https://ambarishgk.me/lab/",
+        "description": "34 real robot models (arms, robot dogs, humanoids and hands) you can move in the browser.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any (web browser)",
+        "isAccessibleForFree": true,
+        "creator": { "@id": "https://ambarishgk.me/#person" }
       }
     ]
   }
   </script>
 
-  <!-- Google Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Init theme before CSS (prevents flash) -->
   <script>
@@ -323,6 +340,67 @@
       color: #bbb
     }
 
+    /* Highlights strip */
+    .highlights {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem
+    }
+
+    .highlights li {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1rem 1.1rem;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, .06);
+      text-align: center
+    }
+
+    .highlights strong {
+      display: block;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #3c58a6;
+      line-height: 1.25
+    }
+
+    .highlights span {
+      display: block;
+      margin-top: .3rem;
+      font-size: .9rem;
+      color: #555
+    }
+
+    .highlights-note {
+      max-width: 760px;
+      margin: 1rem auto 0;
+      text-align: center;
+      font-size: .95rem;
+      color: #555
+    }
+
+    :root[data-theme="dark"] .highlights li {
+      background: #1c1e24
+    }
+
+    :root[data-theme="dark"] .highlights strong {
+      color: #8bb8ff
+    }
+
+    :root[data-theme="dark"] .highlights span,
+    :root[data-theme="dark"] .highlights-note {
+      color: #bbb
+    }
+
+    @media (max-width: 900px) {
+      .highlights {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
     /* Robot Lab feature card above Selected work */
     .lab-feature {
       max-width: 1100px;
@@ -421,6 +499,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
     <a class="logo" href="/">AGK</a>
     <nav class="site-nav" id="nav">
@@ -479,6 +558,17 @@
       </figure>
     </section>
 
+    <section class="section fade-up" aria-labelledby="highlights-title">
+      <h2 id="highlights-title">Highlights</h2>
+      <ul class="highlights">
+        <li><strong>IEEE IMC 2026</strong><span>MoRAL paper, presented in Fukuoka</span></li>
+        <li><strong>Team of 6</strong><span>Led at Smarthub.ai, on a platform with 10K+ cameras</span></li>
+        <li><strong>5 hours to 7 minutes</strong><span>Firmware rollout time for 1K+ devices</span></li>
+        <li><strong>50+ Jetsons</strong><span>Lab fleet I managed at SJSU, 90% available</span></li>
+      </ul>
+      <p class="highlights-note">I also teach and lead outside work: <a href="about.html#leadership">ISSS Global Leader at SJSU</a>, mentored lab members on ROS 2 and SLAM, a free <a href="https://ambarishgk.github.io/ROS2-Tutorial/" target="_blank" rel="noopener" data-goatcounter-click="ros2-course">ROS 2 course</a>, and <a href="videos.html">robotics tutorials on YouTube</a>.</p>
+    </section>
+
     <section class="section fade-up">
       <h2>Publications</h2>
       <article class="card pub-card">
@@ -512,7 +602,7 @@
         </article>
         <article class="card">
           <h3>Software Engineer · Smarthub.ai</h3>
-          <p>May 2021 to Jan 2024 · 10K+ cameras, YOLO in production, 97% faster OTA.</p>
+          <p>May 2021 to Jan 2024 · Led a team of 6 · 10K+ cameras, YOLO in production, 97% faster OTA.</p>
         </article>
       </div>
       <p class="more"><a class="button" href="experience.html">Full experience</a></p>

@@ -12,8 +12,11 @@
 
         // Intercept internal link clicks
         document.addEventListener('click', function (e) {
+            // A click that opens a new tab or window leaves this page in place,
+            // so it must not cover this page with the fade.
+            if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
             var link = e.target.closest('a');
-            if (!link) return;
+            if (!link || link.hasAttribute('download')) return;
             var href = link.getAttribute('href');
             if (!href || href.startsWith('mailto:') || href.startsWith('http') || href.startsWith('#') || link.target === '_blank') return;
             if (transition) transition.classList.add('active');
@@ -21,7 +24,7 @@
     }
 
     // ─── Keyboard Navigation ───
-    // Press 1-5 to jump to pages, ? to show help
+    // Press 1-7 to jump to pages, ? to show help
     var NAV_KEYS = {
         '1': '/',
         '2': 'experience.html',
