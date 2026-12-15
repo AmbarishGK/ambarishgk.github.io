@@ -55,3 +55,4 @@ Perception: LiDAR, BEV, NVIDIA Warp, PyTorch, LoRA.
 - About: https://ambarishgk.me/about.html
 - Blog: https://ambarishgk.me/blog.html
 - Videos: https://ambarishgk.me/videos.html
+- Robot Lab (34 robot models to move in the browser): https://ambarishgk.me/lab/
