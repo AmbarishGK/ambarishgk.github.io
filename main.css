@@ -1511,6 +1511,11 @@ a:hover {
   color: #bbb;
 }
 
+:root[data-theme="dark"] .button,
+:root[data-theme="dark"] .button:hover {
+  color: #fff;
+}
+
 :root[data-theme="dark"] .button-outline {
   border-color: #8bb8ff !important;
   color: #8bb8ff !important;
@@ -2148,7 +2153,7 @@ a:hover {
 
 .pub-split {
   display: grid;
-  grid-template-columns: 1fr 280px;
+  grid-template-columns: minmax(0, 1fr) 280px;
   gap: 1.4rem;
   align-items: start;
 }
@@ -2198,6 +2203,17 @@ a:hover {
 .pub-actions .button {
   font-size: .92rem;
   padding: .4rem .8rem;
+}
+
+/* Filled and outline buttons side by side: give the filled one a matching
+   2px border so both are the same height and the text lines up. */
+.page-ctas .button,
+.pub-actions .button {
+  border: 2px solid transparent;
+}
+
+.pub-main {
+  min-width: 0;
 }
 
 .pub-cite {
