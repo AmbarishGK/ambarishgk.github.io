@@ -1,3 +1,13 @@
+/* Inter, self-hosted (latin, variable weight). License: assets/fonts/OFL.txt */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(assets/fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* =====================================================
    AGK — ambarishgk.me
    Minimalist personal brand: Robotics · AI · Mentor
@@ -1796,4 +1806,39 @@ a:hover {
 
 .video-static li {
   margin: .35rem 0;
+}
+
+/* ---------------- Page intro line under each h1 ---------------- */
+.page-intro {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+  color: #555;
+  font-size: .98rem;
+}
+
+.page-intro-tight {
+  margin-bottom: 1rem;
+}
+
+:root[data-theme="dark"] .page-intro {
+  color: #bbb;
+}
+
+/* ---------------- Skip link (keyboard users) ---------------- */
+.skip-link {
+  position: absolute;
+  left: .5rem;
+  top: -3rem;
+  z-index: 10001;
+  padding: .5rem .8rem;
+  border-radius: 8px;
+  background: #3c58a6;
+  color: #fff;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: .5rem;
+  color: #fff;
 }
