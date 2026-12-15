@@ -618,7 +618,7 @@ a:hover {
 
 .blog-card-meta {
   font-size: .82rem;
-  color: #888;
+  color: #666;
 }
 
 /* Hero featured video */
@@ -788,8 +788,17 @@ a:hover {
 }
 
 .more {
-  text-align: center;
-  margin-top: .5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem 1rem;
+  margin-top: 1.5rem;
+}
+
+/* Two card grids in a row (Blog page) need the same gap as cards inside one grid. */
+.grid.cards + .grid.cards {
+  margin-top: 1rem;
 }
 
 /* GitHub link on cards */
@@ -1253,7 +1262,7 @@ a:hover {
 .blog-loading {
   text-align: center;
   padding: 3rem 1rem;
-  color: #888;
+  color: #666;
 }
 
 .blog-loading .spinner {
@@ -1446,7 +1455,7 @@ a:hover {
 
 .testimonial-card footer span {
   font-size: .82rem;
-  color: #888;
+  color: #666;
 }
 
 :root[data-theme="dark"] .testimonial-card {
@@ -1661,7 +1670,7 @@ a:hover {
 .kb-hint {
   margin: .8rem 0 0;
   font-size: .78rem;
-  color: #999;
+  color: #666;
   text-align: center;
 }
 
@@ -1679,7 +1688,7 @@ a:hover {
 /* ─── Reading Time Badge ─── */
 .reading-time {
   font-size: .78rem;
-  color: #888;
+  color: #666;
   font-style: italic;
 }
 
@@ -2208,7 +2217,8 @@ a:hover {
 /* Filled and outline buttons side by side: give the filled one a matching
    2px border so both are the same height and the text lines up. */
 .page-ctas .button,
-.pub-actions .button {
+.pub-actions .button,
+.more .button {
   border: 2px solid transparent;
 }
 
@@ -2268,11 +2278,21 @@ a:hover {
 }
 
 :root[data-theme="dark"] .pub-cite pre {
+  color-scheme: dark;
   background: #17191e;
   border-color: #2a2d35;
   color: #ddd;
 }
 
 :root[data-theme="dark"] .pub-note {
+  color: #aaa;
+}
+
+/* Small grey text: #666 passes the 4.5:1 contrast rule on white.
+   In dark mode use a light grey so it stays readable. */
+:root[data-theme="dark"] .reading-time,
+:root[data-theme="dark"] .blog-loading,
+:root[data-theme="dark"] .kb-hint,
+:root[data-theme="dark"] .testimonial-card footer span {
   color: #aaa;
 }
