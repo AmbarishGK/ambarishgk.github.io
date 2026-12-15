@@ -63,9 +63,9 @@
                     '<article class="blog-card">' +
                     imageHtml +
                     '<div class="blog-card-body">' +
-                    "<h3><a href=\"" + escapeHtml(item.link) + '" target="_blank" rel="noopener">' +
+                    "<h2><a href=\"" + escapeHtml(item.link) + '" target="_blank" rel="noopener">' +
                     escapeHtml(item.title) +
-                    "</a></h3>" +
+                    "</a></h2>" +
                     "<p>" + escapeHtml(desc) + (desc.length >= 160 ? "..." : "") + "</p>" +
                     '<span class="blog-card-meta">' + escapeHtml(date) + "</span>" +
                     "</div></article>"

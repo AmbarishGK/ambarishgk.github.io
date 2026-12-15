@@ -1849,3 +1849,47 @@ a:hover {
   top: .5rem;
   color: #fff;
 }
+
+/* Card titles that sit right under a page h1 are h2 for a clean heading order.
+   Keep them looking the same as the h3 card titles. */
+.section .card h2 {
+  font-size: 1.17rem;
+  text-align: left;
+  margin: .2rem 0 .6rem;
+  color: #3c58a6;
+}
+
+.section .blog-card-body h2 {
+  font-size: 1.05rem;
+  margin: 0 0 .5rem;
+  color: #1b1b1b;
+}
+
+.section .video-card-body h2 {
+  font-size: 1rem;
+  margin: 0 0 .3rem;
+  color: #1b1b1b;
+}
+
+.section .card h2 a,
+.section .blog-card-body h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.section .card h2 a:hover {
+  text-decoration: underline;
+}
+
+.section .blog-card-body h2 a:hover {
+  color: #3c58a6;
+}
+
+:root[data-theme="dark"] .section .card h2 {
+  color: #a3c0ff;
+}
+
+:root[data-theme="dark"] .section .blog-card-body h2,
+:root[data-theme="dark"] .section .video-card-body h2 {
+  color: #f0f0f0;
+}

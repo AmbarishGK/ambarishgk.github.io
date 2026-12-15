@@ -37,7 +37,7 @@
                     "></lite-youtube>" +
                     '<div class="video-card-body">' +
                     '<span class="video-card-category">' + escapeHtml(v.category || "") + "</span>" +
-                    "<h3>" + escapeHtml(v.title) + "</h3>" +
+                    "<h2>" + escapeHtml(v.title) + "</h2>" +
                     (v.description ? "<p>" + escapeHtml(v.description) + "</p>" : "") +
                     "</div></article>"
                 );

@@ -44,6 +44,7 @@ Details: https://ambarishgk.me/experience.html
 - Ambarish Govindarajulu Kaliamurthi, "MoRAL: Multimodal Reasoning for
   Autonomous Language Models with Sensor-Grounded Spatial BEV Rendering,"
   M.S. thesis, San Jose State University, 2026. Advisor: Dr. Kaikai Liu.
+  https://scholarworks.sjsu.edu/etd_theses/5752
 
 ## Proof of work
 
