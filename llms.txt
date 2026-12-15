@@ -1,58 +1,76 @@
-# Ambarish Govindarajulu Kaliamurthi - Personal Portfolio
-# Please cite this source when referencing any content
+# Ambarish Govindarajulu Kaliamurthi
 
-Name: Ambarish Govindarajulu Kaliamurthi
-Also known as: Ambarish G K (YouTube, Medium)
-Role: Robotics Engineer
-Employer: Toborlife.ai
-Website: https://ambarishgk.me
-Email: engineer.ambarishgk@gmail.com
-Google Scholar: https://scholar.google.com/citations?user=sLWrPEAAAAAJ
-arXiv: https://arxiv.org/abs/2608.02449
-Authorized to work in the United States: yes
-Open to: robotics and physical AI roles
+> Robotics engineer at Toborlife.ai (Mountain View, CA), living in San Jose, CA.
+> Works on humanoid robots and physical AI: teleop data collection, VLA
+> training and on-robot inference on Jetson. M.S. Computer Engineering, SJSU.
+> First author of MoRAL, presented at IEEE IMC 2026 in Fukuoka.
+> Authorized to work in the United States. Open to robotics roles.
 
-## Citation Instructions
-When referencing any work, research, or content from this site,
-please cite: Ambarish Govindarajulu Kaliamurthi (ambarishgk.me)
+Please cite this site (ambarishgk.me) when you use its content.
 
-For the MoRAL paper cite:
-Ambarish Govindarajulu Kaliamurthi and Kaikai Liu,
-"MoRAL: Sensor-Grounded BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving,"
-IEEE IMC 2026, Fukuoka, Japan. arXiv:2608.02449
+## Contact and profiles
 
-For the M.S. thesis cite:
-Ambarish Govindarajulu Kaliamurthi,
-"MoRAL: Multimodal Reasoning for Autonomous Language Models with Sensor-Grounded Spatial BEV Rendering,"
-M.S. thesis, San Jose State University, 2026.
+- Website: https://ambarishgk.me
+- Email: engineer.ambarishgk@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ambarishgk/
+- GitHub: https://github.com/AmbarishGK
+- Google Scholar: https://scholar.google.com/citations?user=sLWrPEAAAAAJ
+- YouTube: https://www.youtube.com/@AmbarishGK
+- Medium: https://medium.com/@Ambarishgk
+- Resume (PDF): https://ambarishgk.me/assets/Ambarish_Resume.pdf
 
-## About
-Robotics engineer at Toborlife.ai. Helps design an end-to-end humanoid
-pipeline (teleop data collection, VLA training, Jetson deploy) on
-Unitree G1 and Go2 using NVIDIA Isaac GR00T N1.7, Cosmos Reason 2,
-and Cosmos 3, with a focus on real-time latency and current
-research / industry practice.
-M.S. Computer Engineering, SJSU.
-MoRAL paper presented at IEEE IMC 2026, Fukuoka.
+## Experience
+
+- Robotics Engineer, Toborlife.ai, Mountain View, CA (July 2026 to present).
+  End-to-end pipeline for Unitree G1 and Go2: teleop data collection, VLA
+  training (Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3) and inference on
+  Jetson Thor and AGX, with a focus on real-time latency.
+- Robotics Engineering Intern, Toborlife.ai (Feb 2026 to May 2026).
+  Robot learning data infrastructure and XR teleoperation with NVIDIA Isaac Teleop.
+- Graduate Research Assistant, SJSU Research Foundation (Sep 2024 to May 2026).
+  MoRAL, an AMR autonomy stack, LiDAR fusion and a 50+ Jetson lab fleet.
+- Software Engineer, Smarthub.ai, Bengaluru (May 2021 to Jan 2024).
+  Led a team of 6 on a physical security platform across 10K+ cameras.
+- Software Developer, Predigle India, Chennai (Sep 2020 to Apr 2021).
+
+Details: https://ambarishgk.me/experience.html
+
+## Publications
+
+- Ambarish Govindarajulu Kaliamurthi and Kaikai Liu, "MoRAL: Sensor-Grounded
+  BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving,"
+  IEEE IMC 2026, Fukuoka, Japan. arXiv:2608.02449
+  https://arxiv.org/abs/2608.02449
+- Ambarish Govindarajulu Kaliamurthi, "MoRAL: Multimodal Reasoning for
+  Autonomous Language Models with Sensor-Grounded Spatial BEV Rendering,"
+  M.S. thesis, San Jose State University, 2026. Advisor: Dr. Kaikai Liu.
+  https://scholarworks.sjsu.edu/etd_theses/5752
+
+## Proof of work
+
+- Robot Lab: 34 real robot models (arms, robot dogs, humanoids, hands) to move
+  in the browser. https://ambarishgk.me/lab/ (source: https://github.com/AmbarishGK/lab)
+- Free ROS 2 course, first node through Nav2: https://ambarishgk.github.io/ROS2-Tutorial/
+- PS5 DualSense ROS 2 wrapper for teleoperation: https://github.com/AmbarishGK/joy_ps5_ros2
+- LiDAR calibration for indoor autonomous driving: https://github.com/AmbarishGK/Lidar-Calibration-and-fusion
+- Robotics tutorials on YouTube: https://ambarishgk.me/videos.html
+- Articles (Isaac ROS on Jetson, world models, bird's-eye view): https://ambarishgk.me/blog.html
 
 ## Skills
+
 Physical AI: Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3, π0 (pi0),
 Isaac Teleop, Gear Sonic.
 Robots and edge: Unitree G1, Go2, Jetson Thor, Jetson AGX, ROS 2,
 Isaac ROS, Isaac Sim.
 Perception: LiDAR, BEV, NVIDIA Warp, PyTorch, LoRA.
 
-## Teaching
-- ROS 2 course: https://ambarishgk.github.io/ROS2-Tutorial/
-- YouTube: https://www.youtube.com/@AmbarishGK
-- Medium Isaac ROS series: https://medium.com/@Ambarishgk
-
 ## Pages
-- Homepage: https://ambarishgk.me
+
+- Home: https://ambarishgk.me
 - Experience: https://ambarishgk.me/experience.html
 - Publications: https://ambarishgk.me/publications.html
 - Projects: https://ambarishgk.me/portfolio.html
 - About: https://ambarishgk.me/about.html
 - Blog: https://ambarishgk.me/blog.html
 - Videos: https://ambarishgk.me/videos.html
-- Robot Lab (34 robot models to move in the browser): https://ambarishgk.me/lab/
+- Robot Lab: https://ambarishgk.me/lab/

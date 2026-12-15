@@ -117,17 +117,17 @@
       box-shadow: 0 4px 16px rgba(0, 0, 0, .06)
     }
 
-    .card h3 {
+    .card h2 {
       margin: .2rem 0 .4rem;
       color: #3c58a6
     }
 
-    .card h3 a {
+    .card h2 a {
       color: inherit;
       text-decoration: none
     }
 
-    .card h3 a:hover {
+    .card h2 a:hover {
       text-decoration: underline
     }
 
@@ -234,6 +234,63 @@
   </style>
 
   <link rel="stylesheet" href="main.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://ambarishgk.me/experience.html",
+  "url": "https://ambarishgk.me/experience.html",
+  "name": "Experience | Ambarish Govindarajulu Kaliamurthi",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://ambarishgk.me/#person",
+    "name": "Ambarish Govindarajulu Kaliamurthi",
+    "jobTitle": "Robotics Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Toborlife.ai",
+      "url": "https://toborlife.ai"
+    },
+    "url": "https://ambarishgk.me/"
+  },
+  "hasPart": {
+    "@type": "ItemList",
+    "name": "Work experience",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Robotics Engineer, Toborlife.ai",
+        "description": "Mountain View, CA · July 2026 to present · Full-time"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Robotics Engineering Intern, Toborlife.ai",
+        "description": "Mountain View, CA · Feb 2026 to May 2026"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Graduate Research Assistant, SJSU Research Foundation",
+        "description": "San Jose, CA · Sep 2024 to May 2026"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Software Engineer, Smarthub.ai",
+        "description": "Bengaluru, India · May 2021 to Jan 2024"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Software Developer, Predigle India Pvt Ltd",
+        "description": "Chennai, India · Sep 2020 to Apr 2021"
+      }
+    ]
+  }
+}
+  </script>
 </head>
 
 <body>
@@ -266,8 +323,8 @@
       <div class="grid cards">
         <!-- Toborlife full-time -->
         <article class="card fade-up">
-          <h3>Robotics Engineer - <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a></h3>
-          <div class="meta">Mountain View, CA · July 2026 – Present · Full-time</div>
+          <h2>Robotics Engineer · <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a></h2>
+          <div class="meta">Mountain View, CA · July 2026 to present · Full-time</div>
           <ul>
             <li>Help design the end-to-end pipeline for Unitree G1 and Go2: teleop data collection, VLA training, and inference on Jetson Thor/AGX. Turning that into a platform so more of the team can run the loop without each person having to know every piece.</li>
             <li>Care about real-time latency in teleop and on-robot inference. Keep the stack current with robotics research and industry practice (Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3).</li>
@@ -279,8 +336,8 @@
 
         <!-- Toborlife intern -->
         <article class="card fade-up">
-          <h3>Robotics Engineering Intern - <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a></h3>
-          <div class="meta">Mountain View, CA · Feb 2026 – May 2026</div>
+          <h2>Robotics Engineering Intern · <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a></h2>
+          <div class="meta">Mountain View, CA · Feb 2026 to May 2026</div>
           <ul>
             <li>Designed robot learning data infrastructure from scratch for humanoid and quadruped platforms: multimodal capture, chunked S3 upload, and annotation schema for the team to build on.</li>
             <li>Built XR teleoperation with NVIDIA Isaac Teleop across Unitree G1, Go2, and Inspire hands. Compared ZMQ, WebRTC, and gRPC for latency.</li>
@@ -290,9 +347,9 @@
 
         <!-- Graduate RA -->
         <article class="card fade-up">
-          <h3>Graduate Research Assistant - <a href="https://www.sjsu.edu/researchfoundation/" target="_blank"
-              rel="noopener">SJSU Research Foundation</a></h3>
-          <div class="meta">San Jose, CA · Sep 2024 – May 2026</div>
+          <h2>Graduate Research Assistant · <a href="https://www.sjsu.edu/researchfoundation/" target="_blank"
+              rel="noopener">SJSU Research Foundation</a></h2>
+          <div class="meta">San Jose, CA · Sep 2024 to May 2026</div>
           <figure class="work-photo">
             <picture>
               <source type="image/webp"
@@ -305,18 +362,18 @@
           <ul>
             <li>Built MoRAL on NVIDIA Cosmos Reason 2: first the model learns to read a bird's-eye view we render from LiDAR and radar, then it learns driving reasoning (what is approaching, whether to brake). Presented at IEEE IMC 2026 in Fukuoka. <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral">arXiv:2608.02449</a>.</li>
             <li>Built and deployed an AMR autonomy stack (MOLA, RTAB-Map, VIO, LiDAR SLAM). Cut a 1,100ms bottleneck with NVIDIA Warp GPU kernels so obstacle avoidance held up on the real robot.</li>
-            <li>Integrated PointPillars 3D detection with LiDAR and camera fusion into a ROS2 MoveIt navigation stack, including NVIDIA Isaac ROS on Jetson.</li>
+            <li>Integrated PointPillars 3D detection with LiDAR and camera fusion into a ROS 2 MoveIt navigation stack, including NVIDIA Isaac ROS on Jetson.</li>
             <li>Built a collaborative perception pipeline merging two LiDAR streams using ICP, NDT, and RANSAC, achieving 88-92% point cloud overlap.</li>
             <li>Managed a 50+ Jetson Orin/Nano fleet via Docker and SSH automation, achieving 90% fleet availability and reducing manual intervention by 40%.</li>
-            <li>Built teleop pipelines and <a href="videos.html">YouTube tutorials</a> enabling students to replicate the full AMR autonomy stack. Mentored lab members on ROS2, SLAM, and sensor fusion.</li>
+            <li>Built teleop pipelines and <a href="videos.html">YouTube tutorials</a> enabling students to replicate the full AMR autonomy stack. Mentored lab members on ROS 2, SLAM, and sensor fusion.</li>
           </ul>
-          <div class="chipline"><span>Cosmos Reason 2</span><span>NVIDIA Warp</span><span>Isaac ROS</span><span>Jetson</span><span>ROS2</span><span>LiDAR</span><span>nuScenes</span></div>
+          <div class="chipline"><span>Cosmos Reason 2</span><span>NVIDIA Warp</span><span>Isaac ROS</span><span>Jetson</span><span>ROS 2</span><span>LiDAR</span><span>nuScenes</span></div>
         </article>
 
         <!-- Smarthub.ai -->
         <article class="card fade-up">
-          <h3>Software Engineer - <a href="https://smarthub.ai" target="_blank" rel="noopener">Smarthub.ai</a></h3>
-          <div class="meta">Bengaluru, India · May 2021 – Jan 2024</div>
+          <h2>Software Engineer · <a href="https://smarthub.ai" target="_blank" rel="noopener">Smarthub.ai</a></h2>
+          <div class="meta">Bengaluru, India · May 2021 to Jan 2024</div>
           <ul>
             <li>Led a team of 6, mentoring 4 junior engineers, managing a physical security platform across 10K+ cameras (AXIS, Avigilon, Hanwha, ONVIF) and access control systems. Primary technical contact for 3 enterprise clients across 15K+ devices, contributing to 35% revenue growth.</li>
             <li>Trained and deployed custom YOLO object detection models on live security camera feeds, owning the full CV training pipeline from data collection to production inference. Built an async Python IoT monitoring system with 99% accuracy, reducing false downtime alerts by 87%.</li>
@@ -328,9 +385,9 @@
 
         <!-- Predigle -->
         <article class="card fade-up">
-          <h3>Software Developer - <a href="https://www.crunchbase.com/organization/predigle" target="_blank"
-              rel="noopener">Predigle India Pvt Ltd</a></h3>
-          <div class="meta">Chennai, India · Sep 2020 – Apr 2021</div>
+          <h2>Software Developer · <a href="https://www.crunchbase.com/organization/predigle" target="_blank"
+              rel="noopener">Predigle India Pvt Ltd</a></h2>
+          <div class="meta">Chennai, India · Sep 2020 to Apr 2021</div>
           <ul>
             <li>Built a B2B SaaS application called Byonic from scratch end to end, praised by customers during PoC. Worked closely with the product team using pair programming to ship features on time.</li>
             <li>Implemented REST APIs handling over 10 million records. Migrated from raw SQL to ORM. Deployed to UAT with zero downtime. Built secure multi-tenant auth using JWT tokens.</li>
