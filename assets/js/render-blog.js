@@ -44,7 +44,40 @@
         }
     }
 
+    // Only link to Medium articles over https; the feed passes through
+    // a third-party proxy, so never trust its links blindly.
+    function safeArticleUrl(link) {
+        try {
+            var u = new URL(link);
+            if (u.protocol !== "https:") return "";
+            if (u.hostname !== "medium.com" && !/\.medium\.com$/.test(u.hostname)) return "";
+            u.search = "";
+            u.hash = "";
+            return u.href;
+        } catch (err) {
+            return "";
+        }
+    }
+
+    // Articles already shown in the pinned row above, so they are not listed twice.
+    function pinnedUrls() {
+        var urls = {};
+        document.querySelectorAll("#blog-pinned a[href]").forEach(function (a) {
+            var u = safeArticleUrl(a.href);
+            if (u) urls[u] = true;
+        });
+        return urls;
+    }
+
     function renderCards(container, items) {
+        var pinned = pinnedUrls();
+        items = items.filter(function (item) {
+            var u = safeArticleUrl(item.link || "");
+            if (!u || pinned[u]) return false;
+            item.link = u;
+            return true;
+        });
+        if (!items.length) return;
         container.innerHTML = items
             .map(function (item) {
                 var thumb = item.thumbnail || extractImage(item.content || item.description || "");
@@ -53,7 +86,7 @@
 
                 var imageHtml;
                 if (thumb) {
-                    imageHtml = '<img src="' + escapeHtml(thumb) + '" alt="' + escapeHtml(item.title) +
+                    imageHtml = '<img src="' + escapeHtml(thumb) + '" alt="' +
                         '" loading="lazy" decoding="async" onerror="this.outerHTML=\'<div class=blog-card-placeholder>📝</div>\'">';
                 } else {
                     imageHtml = '<div class="blog-card-placeholder">📝</div>';

@@ -32,7 +32,8 @@
                 return (
                     '<article class="video-card">' +
                     '<lite-youtube videoid="' + escapeHtml(v.youtubeId) +
-                    '" params="modestbranding=1&rel=0&playsinline=1"' +
+                    '" data-title="' + escapeHtml(v.title) + '"' +
+                    ' params="modestbranding=1&rel=0&playsinline=1"' +
                     (isShort ? ' class="vertical"' : "") +
                     "></lite-youtube>" +
                     '<div class="video-card-body">' +
@@ -54,7 +55,7 @@
             .map(function (cat, i) {
                 return (
                     '<button data-cat="' + escapeHtml(cat) + '"' +
-                    (i === 0 ? ' class="active"' : "") +
+                    (i === 0 ? ' class="active" aria-pressed="true"' : ' aria-pressed="false"') +
                     ">" + escapeHtml(cat) + "</button>"
                 );
             })
@@ -63,8 +64,12 @@
         filterContainer.addEventListener("click", function (e) {
             var btn = e.target.closest("button");
             if (!btn) return;
-            filterContainer.querySelectorAll("button").forEach(function (b) { b.classList.remove("active"); });
+            filterContainer.querySelectorAll("button").forEach(function (b) {
+                b.classList.remove("active");
+                b.setAttribute("aria-pressed", "false");
+            });
             btn.classList.add("active");
+            btn.setAttribute("aria-pressed", "true");
             renderVideos(videoContainerId, btn.getAttribute("data-cat"));
         });
     }

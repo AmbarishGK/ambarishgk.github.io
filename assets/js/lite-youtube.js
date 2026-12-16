@@ -8,13 +8,17 @@
       const params = this.getAttribute("params") || "";
       const poster = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
       const isVertical = this.classList.contains("vertical");
+      // Video title (optional) names the play button and the player for screen readers.
+      const title = this.getAttribute("data-title") || "";
+      const esc = (t) => t.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+      const label = title ? "Play video: " + title : "Play video";
 
       this.innerHTML =
         '<div class="lyt ' + (isVertical ? "vertical" : "") + '" part="button">' +
         '<img src="' +
         poster +
-        '" alt="YouTube poster" loading="lazy" decoding="async">' +
-        '<button aria-label="Play video"></button>' +
+        '" alt="" loading="lazy" decoding="async">' +
+        '<button aria-label="' + esc(label) + '"></button>' +
         "</div>";
 
       const wrapper = this.querySelector(".lyt");
@@ -29,7 +33,7 @@
             "?autoplay=1&playsinline=1" +
             (params ? "&" + params : "");
           this.innerHTML =
-            '<iframe title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" src="' +
+            '<iframe title="' + esc(title || "YouTube video") + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" src="' +
             src +
             '"></iframe>';
         },

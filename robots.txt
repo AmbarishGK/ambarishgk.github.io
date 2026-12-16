@@ -38,3 +38,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://ambarishgk.me/sitemap.xml
+Sitemap: https://ambarishgk.me/lab/sitemap.xml
