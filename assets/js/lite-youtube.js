@@ -32,12 +32,13 @@
             encodeURIComponent(id) +
             "?autoplay=1&playsinline=1" +
             (params ? "&" + params : "");
-          this.innerHTML =
+          // Keep the .lyt box so the player stays 16:9 and fills the card.
+          wrapper.innerHTML =
             '<iframe title="' + esc(title || "YouTube video") + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" src="' +
             src +
             '"></iframe>';
         },
-        { passive: true }
+        { passive: true, once: true }
       );
     }
   }
