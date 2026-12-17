@@ -50,8 +50,8 @@ Details: https://ambarishgk.me/experience.html
 - Winner, Advanced Track (Track 2: research-grade industrial deployments),
   RoboHouse Hack, Menlo Park, December 2026, with the project
   "Let's check the weights".
-- First place, Cloudathon@SJSU 2026, San Jose State University, with a first
-  responder alert project using AWS and a vision-language model.
+- First place, Cloudathon@SJSU 2026 (Cloud Competition), San Jose State
+  University, with a team first responder alert project using AWS and a vision-language model.
 
 ## Leadership and community
 
@@ -62,8 +62,10 @@ Details: https://ambarishgk.me/experience.html
 - Talk and poster at the NSF RINGS PI3 Meeting, hosted at Qualcomm, February
   2025: "RINGS: Enabling Joint Sensing, Communication, and Multi-tenant Edge AI
   for Cooperative Perception Systems" (Prof. Kaikai Liu's lab project).
-- Volunteer at PyTorch Conference 2025, the Humanoids Summit and other robotics
-  conferences.
+- Volunteer at Humanoids Summit 2025, PyTorch Conference 2025, TechCrunch Disrupt
+  2025 and other robotics conferences.
+- Supporting Member of the Open Source Robotics Alliance (OSRA), 2025.
+- Prototyped robot projects at Solo Tech's AI and Robotics GYM.
 
 ## Publications
 
