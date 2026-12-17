@@ -35,6 +35,20 @@ Please cite this site (ambarishgk.me) when you use its content.
 
 Details: https://ambarishgk.me/experience.html
 
+## Research
+
+- Spatial reasoning in small vision-language models: MoRAL (see Publications).
+- Self-improving robot policies: an open pipeline where an agent edits a
+  policy's weights and keeps a change only if a paired test on the same seeds
+  shows a real gain. Toy problems so far, reproducible on a laptop CPU.
+  https://github.com/AmbarishGK/Agentic-Robotics
+- Robot learning data: teleop and data pipelines for VLA training at Toborlife.ai.
+
+## Awards
+
+- Winner, Track 2 (research-grade industrial deployments), RoboHouse Hack,
+  Menlo Park, December 2026, with the project "Let's check the weights".
+
 ## Publications
 
 - Ambarish Govindarajulu Kaliamurthi and Kaikai Liu, "MoRAL: Sensor-Grounded

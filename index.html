@@ -73,6 +73,7 @@
         "name": "Toborlife.ai",
         "url": "https://toborlife.ai"
       },
+      "award": "Winner, Track 2, RoboHouse Hack, Menlo Park, December 2026",
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "San Jose State University",
@@ -95,6 +96,9 @@
         "LiDAR",
         "Jetson Thor",
         "Robot Learning",
+        "Agentic Robotics",
+        "Robot Policy Weight Editing",
+        "Efficient Vision-Language Models",
         "Robotics",
         "Teleoperation",
         "Sensor Fusion",
@@ -520,7 +524,7 @@
       margin: 0 auto;
       max-width: 1100px;
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
       gap: 1rem
     }
 
@@ -641,7 +645,7 @@
       <div class="intro">
         <h1>Hey, I'm Ambarish</h1>
         <p class="tagline" style="font-size:.95rem;margin:.2rem 0 .5rem;">Ambarish Govindarajulu Kaliamurthi</p>
-        <p class="role-line">Robotics Engineer at <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a>. Humanoid robots, physical AI and perception.</p>
+        <p class="role-line">Robotics Engineer at <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a>. I build and research humanoid robots, robot learning and perception.</p>
         <p class="tagline">I wanted to work on machines that move through a room, not only through a dataset. That's why I spend my time on humanoids and perception.</p>
         <p class="hero-ctas">
           <a class="button" href="assets/Ambarish_Resume.pdf" data-umami-event="resume-download" target="_blank" rel="noopener" data-goatcounter-click="resume">Resume (PDF)</a>
@@ -725,9 +729,32 @@
       </figure>
     </section>
 
+    <section class="section fade-up" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">What I research</h2>
+      <p class="page-intro">I build robots at work, and I also study how they learn. Three threads, each with something you can open.</p>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Small models that reason about space</h3>
+          <p>Can a 2B vision-language model read a bird's-eye view of LiDAR and radar and decide when to brake? MoRAL says yes: it beat a zero-shot 8B model and runs in 4.6 GB on edge hardware.</p>
+          <p><a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral-research">Read the MoRAL paper</a></p>
+        </article>
+        <article class="card">
+          <h3>Robot policies that improve themselves</h3>
+          <p>An agent proposes a change to a policy's weights, tests it on the same seeds before and after, and keeps it only if the gain beats the noise. Open and reproducible on a laptop. Toy problems for now, not a humanoid result yet.</p>
+          <p><a href="https://github.com/AmbarishGK/Agentic-Robotics" target="_blank" rel="noopener" data-goatcounter-click="agentic-robotics">See the Agentic-Robotics repo</a></p>
+        </article>
+        <article class="card">
+          <h3>Data that teaches robots</h3>
+          <p>VLA and world action models need good human demonstrations. At Toborlife I work on the teleop and data pipeline that records them on real robots, with an eye on latency.</p>
+          <p><a href="experience.html">See my experience</a></p>
+        </article>
+      </div>
+    </section>
+
     <section class="section fade-up" aria-labelledby="highlights-title">
       <h2 id="highlights-title">Highlights</h2>
       <ul class="highlights">
+        <li><strong>Track 2 winner</strong><span>RoboHouse Hack, Menlo Park, Dec 2026, with "Let's check the weights"</span></li>
         <li><strong>25+ race conditions</strong><span>Caught before launch with a 10K-client IoT simulator I built</span></li>
         <li><strong>Team of 6</strong><span>Led at Smarthub.ai, on a platform with 10K+ cameras</span></li>
         <li><strong>5 hours to 7 minutes</strong><span>Firmware rollout time for 1K+ devices</span></li>
