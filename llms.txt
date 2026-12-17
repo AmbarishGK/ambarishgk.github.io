@@ -82,7 +82,7 @@ Perception: LiDAR, BEV, NVIDIA Warp, PyTorch, LoRA.
 
 - Home: https://ambarishgk.me
 - Experience: https://ambarishgk.me/experience.html
-- Publications: https://ambarishgk.me/publications.html
+- Research and publications: https://ambarishgk.me/publications.html
 - Projects: https://ambarishgk.me/portfolio.html
 - About: https://ambarishgk.me/about.html
 - Blog: https://ambarishgk.me/blog.html
