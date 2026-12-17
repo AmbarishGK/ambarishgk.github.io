@@ -2458,3 +2458,24 @@ a:hover {
   background: rgba(255, 210, 80, .12);
   border-color: rgba(255, 210, 80, .35);
 }
+
+/* Say hello box: buttons readable on the blue background, light and dark */
+.mentorship-cta a.button,
+:root[data-theme="dark"] .mentorship-cta a.button,
+:root[data-theme="dark"] .mentorship-cta a.button:hover {
+  background: #fff;
+  color: #3c58a6;
+}
+
+.mentorship-cta a.button-outline,
+:root[data-theme="dark"] .mentorship-cta a.button-outline {
+  background: transparent !important;
+  border: 2px solid #fff !important;
+  color: #fff !important;
+}
+
+.mentorship-cta a.button-outline:hover,
+:root[data-theme="dark"] .mentorship-cta a.button-outline:hover {
+  background: #fff !important;
+  color: #3c58a6 !important;
+}
