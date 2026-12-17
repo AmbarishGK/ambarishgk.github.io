@@ -22,9 +22,10 @@ Please cite this site (ambarishgk.me) when you use its content.
 ## Experience
 
 - Robotics Engineer, Toborlife.ai, Mountain View, CA (July 2026 to present).
-  End-to-end pipeline for Unitree G1 and Go2: teleop data collection, VLA
+  End-to-end pipeline for Unitree G1, Go2 and A2: teleop data collection, VLA
   training (Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3) and inference on
-  Jetson Thor and AGX, with a focus on real-time latency.
+  Jetson Thor and AGX, with a focus on real-time latency. Also works with the
+  Unitree H2 humanoid; more about that work later, where it can be shared.
 - Robotics Engineering Intern, Toborlife.ai (Feb 2026 to May 2026).
   Robot learning data infrastructure and XR teleoperation with NVIDIA Isaac Teleop.
 - Graduate Research Assistant, SJSU Research Foundation (Sep 2024 to May 2026).
@@ -46,8 +47,26 @@ Details: https://ambarishgk.me/experience.html
 
 ## Awards
 
-- Winner, Track 2 (research-grade industrial deployments), RoboHouse Hack,
-  Menlo Park, December 2026, with the project "Let's check the weights".
+- Winner, Advanced Track (Track 2: research-grade industrial deployments),
+  RoboHouse Hack, Menlo Park, December 2026, with the project
+  "Let's check the weights".
+- First place, Cloudathon@SJSU 2026 (Cloud Competition), San Jose State
+  University, with a team first responder alert project using AWS and a vision-language model.
+
+## Leadership and community
+
+- Global Leader, International Student and Scholar Services (ISSS),
+  San Jose State University, 2024 to 2025.
+- Spoke on ISSS student panels at San Jose State University.
+- Student Assistant at the ISSS front desk, San Jose State University, alongside
+  the Global Leader role.
+- Talk and poster at the NSF RINGS PI3 Meeting, hosted at Qualcomm, February
+  2025: "RINGS: Enabling Joint Sensing, Communication, and Multi-tenant Edge AI
+  for Cooperative Perception Systems" (Prof. Kaikai Liu's lab project).
+- Volunteer at Humanoids Summit 2025, PyTorch Conference 2025, TechCrunch Disrupt
+  2025 and other robotics conferences.
+- Supporting Member of the Open Source Robotics Alliance (OSRA), 2025.
+- Prototyped robot projects at Solo Tech's AI and Robotics GYM.
 
 ## Publications
 
@@ -74,7 +93,7 @@ Details: https://ambarishgk.me/experience.html
 
 Physical AI: Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3, π0 (pi0),
 Isaac Teleop, Gear Sonic.
-Robots and edge: Unitree G1, Go2, Jetson Thor, Jetson AGX, ROS 2,
+Robots and edge: Unitree G1, Go2, A2, H2, dexterous hands, Jetson Thor, Jetson AGX, ROS 2,
 Isaac ROS, Isaac Sim.
 Perception: LiDAR, BEV, NVIDIA Warp, PyTorch, LoRA.
 
