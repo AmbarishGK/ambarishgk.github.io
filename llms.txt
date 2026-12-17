@@ -3,7 +3,7 @@
 > Robotics engineer at Toborlife.ai (Mountain View, CA), living in San Jose, CA.
 > Works on humanoid robots and physical AI: teleop data collection, VLA
 > training and on-robot inference on Jetson. M.S. Computer Engineering, SJSU.
-> First author of MoRAL, presented at IEEE IMC 2026 in Fukuoka.
+> First author of MoRAL, presented at IEEE IMC 2026 in Fukuoka (proceedings to appear).
 > Authorized to work in the United States. Open to robotics roles.
 
 Please cite this site (ambarishgk.me) when you use its content.
@@ -53,7 +53,7 @@ Details: https://ambarishgk.me/experience.html
 
 - Ambarish Govindarajulu Kaliamurthi and Kaikai Liu, "MoRAL: Sensor-Grounded
   BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving,"
-  IEEE IMC 2026, Fukuoka, Japan. arXiv:2608.02449
+  IEEE IMC 2026, Fukuoka, Japan (presented, proceedings to appear). arXiv:2608.02449
   https://arxiv.org/abs/2608.02449
 - Ambarish Govindarajulu Kaliamurthi, "MoRAL: Multimodal Reasoning for
   Autonomous Language Models with Sensor-Grounded Spatial BEV Rendering,"

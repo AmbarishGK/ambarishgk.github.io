@@ -26,5 +26,5 @@ Thesis: MoRAL: Multimodal Reasoning for Autonomous Language Models with Sensor-G
 /* PUBLICATIONS */
 Paper: MoRAL: Sensor-Grounded BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving
 Authors: Ambarish Govindarajulu Kaliamurthi, Kaikai Liu
-Venue: IEEE IMC 2026, Fukuoka, Japan (presented)
+Venue: IEEE IMC 2026, Fukuoka, Japan (presented, proceedings to appear)
 Preprint: https://arxiv.org/abs/2608.02449
