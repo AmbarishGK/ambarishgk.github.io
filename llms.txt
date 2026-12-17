@@ -50,6 +50,8 @@ Details: https://ambarishgk.me/experience.html
 - Winner, Advanced Track (Track 2: research-grade industrial deployments),
   RoboHouse Hack, Menlo Park, December 2026, with the project
   "Let's check the weights".
+- First place, Cloudathon@SJSU 2026, San Jose State University, with a first
+  responder alert project using AWS and a vision-language model.
 
 ## Leadership and community
 
@@ -57,8 +59,6 @@ Details: https://ambarishgk.me/experience.html
   San Jose State University, 2024 to 2025.
 - Student Assistant at the ISSS front desk, San Jose State University, alongside
   the Global Leader role.
-- Cloudathon@SJSU 2026 hackathon: a first responder alert project using AWS and
-  a vision-language model.
 - Talk and poster at the NSF RINGS PI3 Meeting, hosted at Qualcomm, February
   2025: "RINGS: Enabling Joint Sensing, Communication, and Multi-tenant Edge AI
   for Cooperative Perception Systems" (Prof. Kaikai Liu's lab project).
