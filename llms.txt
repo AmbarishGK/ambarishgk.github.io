@@ -66,7 +66,6 @@ Details: https://ambarishgk.me/experience.html
 - Volunteer at Humanoids Summit 2025, PyTorch Conference 2025, TechCrunch Disrupt
   2025 and other robotics conferences.
 - Supporting Member of the Open Source Robotics Alliance (OSRA), 2025.
-- Prototyped robot projects at Solo Tech's AI and Robotics GYM.
 
 ## Publications
 
