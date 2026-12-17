@@ -3,7 +3,7 @@
 > Robotics engineer at Toborlife.ai (Mountain View, CA), living in San Jose, CA.
 > Works on humanoid robots and physical AI: teleop data collection, VLA
 > training and on-robot inference on Jetson. M.S. Computer Engineering, SJSU.
-> First author of MoRAL, presented at IEEE IMC 2026 in Fukuoka.
+> First author of MoRAL, presented at IEEE IMC 2026 in Fukuoka (proceedings to appear).
 > Authorized to work in the United States. Open to robotics roles.
 
 Please cite this site (ambarishgk.me) when you use its content.
@@ -35,11 +35,25 @@ Please cite this site (ambarishgk.me) when you use its content.
 
 Details: https://ambarishgk.me/experience.html
 
+## Research
+
+- Spatial reasoning in small vision-language models: MoRAL (see Publications).
+- Self-improving robot policies: an open pipeline where an agent edits a
+  policy's weights and keeps a change only if a paired test on the same seeds
+  shows a real gain. Toy problems so far, reproducible on a laptop CPU.
+  https://github.com/AmbarishGK/Agentic-Robotics
+- Robot learning data: teleop and data pipelines for VLA training at Toborlife.ai.
+
+## Awards
+
+- Winner, Track 2 (research-grade industrial deployments), RoboHouse Hack,
+  Menlo Park, December 2026, with the project "Let's check the weights".
+
 ## Publications
 
 - Ambarish Govindarajulu Kaliamurthi and Kaikai Liu, "MoRAL: Sensor-Grounded
   BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving,"
-  IEEE IMC 2026, Fukuoka, Japan. arXiv:2608.02449
+  IEEE IMC 2026, Fukuoka, Japan (presented, proceedings to appear). arXiv:2608.02449
   https://arxiv.org/abs/2608.02449
 - Ambarish Govindarajulu Kaliamurthi, "MoRAL: Multimodal Reasoning for
   Autonomous Language Models with Sensor-Grounded Spatial BEV Rendering,"
@@ -68,7 +82,7 @@ Perception: LiDAR, BEV, NVIDIA Warp, PyTorch, LoRA.
 
 - Home: https://ambarishgk.me
 - Experience: https://ambarishgk.me/experience.html
-- Publications: https://ambarishgk.me/publications.html
+- Research and publications: https://ambarishgk.me/publications.html
 - Projects: https://ambarishgk.me/portfolio.html
 - About: https://ambarishgk.me/about.html
 - Blog: https://ambarishgk.me/blog.html

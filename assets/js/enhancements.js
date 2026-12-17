@@ -76,7 +76,7 @@
             '<h3>Keyboard Shortcuts</h3>' +
             '<div class="kb-row"><kbd>1</kbd> Home</div>' +
             '<div class="kb-row"><kbd>2</kbd> Experience</div>' +
-            '<div class="kb-row"><kbd>3</kbd> Publications</div>' +
+            '<div class="kb-row"><kbd>3</kbd> Research</div>' +
             '<div class="kb-row"><kbd>4</kbd> Projects</div>' +
             '<div class="kb-row"><kbd>5</kbd> About</div>' +
             '<div class="kb-row"><kbd>6</kbd> Blog</div>' +

@@ -2198,7 +2198,8 @@ a:hover {
   color: #3c58a6;
 }
 
-.section.pubs-page .pub-card h2 {
+.section.pubs-page .pub-card h2,
+.section.pubs-page .pub-card h3 {
   margin: 0 0 .5rem;
   font-size: 1.22rem;
   line-height: 1.35;
@@ -2285,6 +2286,7 @@ a:hover {
 }
 
 :root[data-theme="dark"] .section.pubs-page .pub-card h2,
+:root[data-theme="dark"] .section.pubs-page .pub-card h3,
 :root[data-theme="dark"] .pub-authors strong {
   color: #f0f0f0;
 }
@@ -2312,4 +2314,115 @@ a:hover {
 :root[data-theme="dark"] .kb-hint,
 :root[data-theme="dark"] .testimonial-card footer span {
   color: #aaa;
+}
+
+/* ---------- Research threads (home and Research page) ----------
+   One <li> per thread. To add a thread, copy an <li>; the grid makes room. */
+.threads {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 1.2rem;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  text-align: left;
+}
+
+.pubs-page .threads {
+  max-width: 900px;
+}
+
+.threads li {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  background: #fff;
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .06);
+  border-top: 3px solid #3c58a6;
+}
+
+.thread-kind {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #3c58a6;
+}
+
+.section .threads h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.threads p {
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.5;
+  color: #555;
+  flex: 1;
+}
+
+.threads a {
+  margin-top: .35rem;
+  font-weight: 600;
+  color: #3c58a6;
+}
+
+.threads a::after {
+  content: " \2192";
+}
+
+.pubs-subhead {
+  margin-top: 2rem !important;
+  font-size: 1.3rem !important;
+}
+
+:root[data-theme="dark"] .threads li {
+  background: #1c1e24;
+  border-top-color: #8bb8ff;
+}
+
+:root[data-theme="dark"] .thread-kind,
+:root[data-theme="dark"] .threads a {
+  color: #8bb8ff;
+}
+
+:root[data-theme="dark"] .threads p {
+  color: #bbb;
+}
+
+/* ---------- Awards in the hero ----------
+   To add an award, copy the <li> in index.html. */
+.hero-awards {
+  list-style: none;
+  padding: 0;
+  margin: .2rem 0 .5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem;
+}
+
+.hero-awards li {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .3rem .75rem;
+  border-radius: 999px;
+  font-size: .88rem;
+  font-weight: 600;
+  color: #6b4e00;
+  background: #fff4d1;
+  border: 1px solid #f0d78a;
+}
+
+:root[data-theme="dark"] .hero-awards li {
+  color: #ffe08a;
+  background: rgba(255, 210, 80, .12);
+  border-color: rgba(255, 210, 80, .35);
 }

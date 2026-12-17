@@ -73,6 +73,7 @@
         "name": "Toborlife.ai",
         "url": "https://toborlife.ai"
       },
+      "award": "Winner, Track 2, RoboHouse Hack, Menlo Park, December 2026",
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "San Jose State University",
@@ -95,6 +96,9 @@
         "LiDAR",
         "Jetson Thor",
         "Robot Learning",
+        "Agentic Robotics",
+        "Robot Policy Weight Editing",
+        "Efficient Vision-Language Models",
         "Robotics",
         "Teleoperation",
         "Sensor Fusion",
@@ -618,7 +622,7 @@
     <nav class="site-nav" id="nav">
       <a class="active" aria-current="page" href="/">Home</a>
       <a href="experience.html">Experience</a>
-      <a href="publications.html">Publications</a>
+      <a href="publications.html">Research</a>
       <a href="portfolio.html">Projects</a>
       <a href="about.html">About</a>
       <a href="blog.html">Blog</a>
@@ -641,7 +645,7 @@
       <div class="intro">
         <h1>Hey, I'm Ambarish</h1>
         <p class="tagline" style="font-size:.95rem;margin:.2rem 0 .5rem;">Ambarish Govindarajulu Kaliamurthi</p>
-        <p class="role-line">Robotics Engineer at <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a>. Humanoid robots, physical AI and perception.</p>
+        <p class="role-line">Robotics Engineer at <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a>. I build and research humanoid robots, robot learning and perception.</p>
         <p class="tagline">I wanted to work on machines that move through a room, not only through a dataset. That's why I spend my time on humanoids and perception.</p>
         <p class="hero-ctas">
           <a class="button" href="assets/Ambarish_Resume.pdf" data-umami-event="resume-download" target="_blank" rel="noopener" data-goatcounter-click="resume">Resume (PDF)</a>
@@ -655,6 +659,10 @@
           <a href="https://www.youtube.com/@AmbarishGK" target="_blank" rel="me noopener" data-goatcounter-click="youtube">YouTube</a>
           <a href="https://medium.com/@Ambarishgk" target="_blank" rel="me noopener">Medium</a>
         </p>
+        <ul class="hero-awards" aria-label="Awards">
+          <!-- To add an award, copy this <li>. -->
+          <li><span aria-hidden="true">🏆</span> Track 2 winner, RoboHouse Hack 2026</li>
+        </ul>
         <p class="meta-line">M.S. Computer Engineering, SJSU</p>
         <p class="work-auth">Authorized to work in the US. Open to robotics roles.</p>
       </div>
@@ -667,7 +675,7 @@
         <li>
           <span class="proof-kind">Paper</span>
           <strong>MoRAL, IEEE IMC 2026</strong>
-          <span>Presented in Fukuoka. Co-author: Dr. Kaikai Liu, SJSU.</span>
+          <span>Presented in Fukuoka, proceedings to appear. Co-author: Dr. Kaikai Liu, SJSU.</span>
           <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral" data-umami-event="arxiv-click">Read on arXiv</a>
         </li>
         <li>
@@ -736,24 +744,31 @@
       <p class="highlights-note">I also teach and lead outside work: <a href="about.html#leadership">ISSS Global Leader at SJSU</a>, mentored lab members on ROS 2 and SLAM, a free <a href="https://ambarishgk.github.io/ROS2-Tutorial/" target="_blank" rel="noopener" data-goatcounter-click="ros2-course">ROS 2 course</a>, and <a href="videos.html">robotics tutorials on YouTube</a>.</p>
     </section>
 
-    <section class="section fade-up">
-      <h2>Publications</h2>
-      <article class="card pub-card">
-        <h3>MoRAL: Sensor-Grounded BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving</h3>
-        <p class="pub-venue">Ambarish Govindarajulu Kaliamurthi, Kaikai Liu · IEEE IMC 2026, Fukuoka (presented) · arXiv:2608.02449</p>
-        <p class="pub-result">I taught NVIDIA Cosmos Reason 2 to read a bird's-eye view we render from LiDAR and radar, then to reason about driving: what is approaching, whether to brake. Two stages: learn to read the scene, then learn to decide.</p>
-        <figure class="pub-figure">
-          <picture>
-            <source type="image/webp" srcset="assets/img/bev-640.webp 640w, assets/img/bev-960.webp 960w" sizes="(max-width: 680px) calc(100vw - 2rem), 520px">
-            <img src="assets/img/bev.jpg" width="640" height="640" alt="Bird's-eye-view sensor plot: ego vehicle at center, LiDAR points and tracked objects around it" loading="lazy" decoding="async" fetchpriority="low">
-          </picture>
-          <figcaption>Bird's-eye view of a scene, the kind of input MoRAL reasons over</figcaption>
-        </figure>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral" data-umami-event="arxiv-click">arXiv</a>
-          <a href="publications.html">Thesis and paper</a>
-        </div>
-      </article>
+    <section class="section fade-up" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <p class="page-intro">I build robots at work, and I also study how they learn. Each thread links to something you can check.</p>
+      <ul class="threads">
+        <!-- To add a research thread, copy one <li> and change its text and link. -->
+        <li>
+          <span class="thread-kind">Paper · IEEE IMC 2026</span>
+          <h3>Small models that reason about space</h3>
+          <p>Can a 2B vision-language model read a bird's-eye view of LiDAR and radar and decide when to brake? In MoRAL it beat a zero-shot 8B model and runs in 4.6 GB, small enough for edge hardware.</p>
+          <a href="publications.html#moral">Paper and thesis</a>
+        </li>
+        <li>
+          <span class="thread-kind">Open code</span>
+          <h3>Robot policies that improve themselves</h3>
+          <p>An agent proposes a change to a policy's weights, tests it on the same seeds before and after, and keeps it only if the gain beats the noise. Toy problems for now, and anyone can rerun it on a laptop.</p>
+          <a href="https://github.com/AmbarishGK/Agentic-Robotics" target="_blank" rel="noopener" data-goatcounter-click="agentic-robotics">See the code</a>
+        </li>
+        <li>
+          <span class="thread-kind">At work</span>
+          <h3>Data that teaches robots</h3>
+          <p>VLA and world action models learn from human demonstrations. At Toborlife I work on the teleop and data pipeline that records them on real robots, with a close eye on latency.</p>
+          <a href="experience.html">See my experience</a>
+        </li>
+      </ul>
+      <p class="more"><a class="button button-outline" href="publications.html">Research and publications</a></p>
     </section>
 
     <section class="section fade-up">
