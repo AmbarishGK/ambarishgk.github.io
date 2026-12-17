@@ -55,7 +55,10 @@ Details: https://ambarishgk.me/experience.html
 
 - Global Leader, International Student and Scholar Services (ISSS),
   San Jose State University, 2024 to 2025.
-- Volunteer at the Humanoids Summit, PyTorch Conference and other robotics
+- Talk and poster at the NSF RINGS PI3 Meeting, hosted at Qualcomm, February
+  2025: "RINGS: Enabling Joint Sensing, Communication, and Multi-tenant Edge AI
+  for Cooperative Perception Systems" (Prof. Kaikai Liu's lab project).
+- Volunteer at PyTorch Conference 2025, the Humanoids Summit and other robotics
   conferences.
 
 ## Publications
