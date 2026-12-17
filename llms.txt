@@ -22,7 +22,7 @@ Please cite this site (ambarishgk.me) when you use its content.
 ## Experience
 
 - Robotics Engineer, Toborlife.ai, Mountain View, CA (July 2026 to present).
-  End-to-end pipeline for Unitree G1 and Go2: teleop data collection, VLA
+  End-to-end pipeline for Unitree G1, Go2 and A2: teleop data collection, VLA
   training (Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3) and inference on
   Jetson Thor and AGX, with a focus on real-time latency.
 - Robotics Engineering Intern, Toborlife.ai (Feb 2026 to May 2026).
@@ -46,8 +46,16 @@ Details: https://ambarishgk.me/experience.html
 
 ## Awards
 
-- Winner, Track 2 (research-grade industrial deployments), RoboHouse Hack,
-  Menlo Park, December 2026, with the project "Let's check the weights".
+- Winner, Advanced Track (Track 2: research-grade industrial deployments),
+  RoboHouse Hack, Menlo Park, December 2026, with the project
+  "Let's check the weights".
+
+## Leadership and community
+
+- Global Leader, International Student and Scholar Services (ISSS),
+  San Jose State University, 2024 to 2025.
+- Volunteer at the Humanoids Summit, PyTorch Conference and other robotics
+  conferences.
 
 ## Publications
 
@@ -74,7 +82,7 @@ Details: https://ambarishgk.me/experience.html
 
 Physical AI: Isaac GR00T N1.7, Cosmos Reason 2, Cosmos 3, π0 (pi0),
 Isaac Teleop, Gear Sonic.
-Robots and edge: Unitree G1, Go2, Jetson Thor, Jetson AGX, ROS 2,
+Robots and edge: Unitree G1, Go2, A2, dexterous hands, Jetson Thor, Jetson AGX, ROS 2,
 Isaac ROS, Isaac Sim.
 Perception: LiDAR, BEV, NVIDIA Warp, PyTorch, LoRA.
 
