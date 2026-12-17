@@ -444,7 +444,7 @@
       margin: 0 auto;
       max-width: 1100px;
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 1rem
     }
 
@@ -499,13 +499,7 @@
       color: #bbb
     }
 
-    @media (max-width: 900px) {
-      .proof {
-        grid-template-columns: repeat(2, 1fr)
-      }
-    }
-
-    @media (max-width: 560px) {
+    @media (max-width: 760px) {
       .proof {
         grid-template-columns: 1fr
       }
@@ -646,7 +640,7 @@
       </picture>
 
       <div class="intro">
-        <h1>Hey, I'm Ambarish, a robotics engineer</h1>
+        <h1>Hey, I'm Ambarish</h1>
         <p class="tagline" style="font-size:.95rem;margin:.2rem 0 .5rem;">Ambarish Govindarajulu Kaliamurthi</p>
         <p class="role-line">Robotics Engineer at <a href="https://toborlife.ai" target="_blank" rel="noopener">Toborlife.ai</a>. I build and research humanoid robots, robot learning and perception.</p>
         <p class="tagline">I wanted to work on machines that move through a room, not only through a dataset. That's why I spend my time on humanoids and perception.</p>
@@ -676,12 +670,6 @@
       <h2 id="proof-title">Proof of work</h2>
       <p class="page-intro">Things you can open and check for yourself.</p>
       <ul class="proof">
-        <li>
-          <span class="proof-kind">Paper</span>
-          <strong>MoRAL, IEEE IMC 2026</strong>
-          <span>Presented in Fukuoka, proceedings to appear. Co-author: Dr. Kaikai Liu, SJSU.</span>
-          <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral" data-umami-event="arxiv-click">Read on arXiv</a>
-        </li>
         <li>
           <span class="proof-kind">Live demo</span>
           <strong>Robot Lab</strong>
@@ -734,7 +722,7 @@
         <li><strong>5 hours to 7 minutes</strong><span>Firmware rollout time for 1K+ devices</span></li>
         <li><strong>50+ Jetsons</strong><span>Lab fleet I managed at SJSU, 90% available</span></li>
       </ul>
-      <p class="highlights-note">Outside work I lead and teach: ISSS Global Leader at SJSU, volunteer at robotics conferences, and a free ROS 2 course. <a href="about.html#leadership">More on About</a></p>
+      <p class="highlights-note">Outside work: ISSS Global Leader at SJSU, and volunteer at robotics conferences. <a href="about.html#leadership">More on About</a></p>
     </section>
 
     <section class="section fade-up" id="research" aria-labelledby="research-title">
@@ -746,19 +734,13 @@
           <span class="thread-kind">Paper · IEEE IMC 2026</span>
           <h3>Small models that reason about space</h3>
           <p>In MoRAL, a 2B model reads a bird's-eye view of LiDAR and radar, beats a zero-shot 8B model, and fits on edge hardware.</p>
-          <a href="publications.html#moral">Paper and thesis</a>
+          <a href="https://arxiv.org/abs/2608.02449" target="_blank" rel="noopener" data-goatcounter-click="arxiv-moral" data-umami-event="arxiv-click">Read on arXiv</a>
         </li>
         <li>
           <span class="thread-kind">Open code</span>
           <h3>Robot policies that improve themselves</h3>
           <p>An agent changes a policy's weights and keeps the change only if the gain beats the noise. Open code, early stage.</p>
           <a href="https://github.com/AmbarishGK/Agentic-Robotics" target="_blank" rel="noopener" data-goatcounter-click="agentic-robotics">See the code</a>
-        </li>
-        <li>
-          <span class="thread-kind">At work</span>
-          <h3>Data that teaches robots</h3>
-          <p>At Toborlife I work on the teleop and data pipeline that records human demonstrations on real robots.</p>
-          <a href="experience.html">See my experience</a>
         </li>
       </ul>
       <p class="more"><a class="button button-outline" href="publications.html">Research and publications</a></p>
@@ -769,7 +751,7 @@
       <div class="grid cards" style="grid-template-columns:1fr">
         <article class="card">
           <h3>Robotics Engineer · Toborlife.ai</h3>
-          <p>July 2026 to present. Helping design the teleop-to-VLA pipeline, with an eye on latency.</p>
+          <p>July 2026 to present · Full-time.</p>
         </article>
         <article class="card">
           <h3>Graduate Research Assistant · SJSU</h3>
