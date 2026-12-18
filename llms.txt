@@ -77,7 +77,7 @@ Details: https://ambarishgk.me/experience.html
 
 ## Proof of work
 
-- Robot Lab: 34 real robot models (arms, robot dogs, humanoids, hands) to move
+- Robot Lab: 38 real robot models (arms, robot dogs, humanoids, hands) to move
   in the browser. https://ambarishgk.me/lab/ (source: https://github.com/AmbarishGK/lab)
 - Free ROS 2 course, first node through Nav2: https://ambarishgk.github.io/ROS2-Tutorial/
 - PS5 DualSense ROS 2 wrapper for teleoperation: https://github.com/AmbarishGK/joy_ps5_ros2
