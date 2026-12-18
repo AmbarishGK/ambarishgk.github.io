@@ -41,9 +41,8 @@ Details: https://ambarishgk.me/experience.html
 - Spatial reasoning in small vision-language models: MoRAL (see Publications).
 - Self-improving robot policies: an open pipeline where an agent edits a
   policy's weights and keeps a change only if a paired test on the same seeds
-  shows a real gain. Toy problems so far, reproducible on a laptop CPU.
+  shows a real gain. Early stage, reproducible on a laptop CPU.
   https://github.com/AmbarishGK/Agentic-Robotics
-- Robot learning data: teleop and data pipelines for VLA training at Toborlife.ai.
 
 ## Awards
 
@@ -56,10 +55,8 @@ Details: https://ambarishgk.me/experience.html
 ## Leadership and community
 
 - Global Leader, International Student and Scholar Services (ISSS),
-  San Jose State University, 2024 to 2025.
-- Spoke on ISSS student panels at San Jose State University.
-- Student Assistant at the ISSS front desk, San Jose State University, alongside
-  the Global Leader role.
+  San Jose State University, 2024 to 2025. Ran events for international
+  students and spoke on student panels.
 - Talk and poster at the NSF RINGS PI3 Meeting, hosted at Qualcomm, February
   2025: "RINGS: Enabling Joint Sensing, Communication, and Multi-tenant Edge AI
   for Cooperative Perception Systems" (Prof. Kaikai Liu's lab project).
