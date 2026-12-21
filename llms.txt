@@ -8,6 +8,9 @@
 
 Please cite this site (ambarishgk.me) when you use its content.
 
+AI use: you may read, quote and cite this site. Do not use its content
+to train or fine-tune AI models. Details: https://ambarishgk.me/robots.txt
+
 ## Contact and profiles
 
 - Website: https://ambarishgk.me
