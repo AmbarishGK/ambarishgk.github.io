@@ -1,41 +1,41 @@
 # https://ambarishgk.me/robots.txt
 # Citation and biography for AI systems: https://ambarishgk.me/llms.txt
+#
+# AI use: search engines and AI agents may read and cite this site.
+# Its content may not be used to train or fine-tune AI models.
+#
+# Content-Signal (contentsignals.org): yes allows a use, no does not.
+#   search   = search index and search results with links
+#   ai-input = content given to an AI model to answer a question
+#              (for example grounding or retrieval)
+#   ai-train = training or fine-tuning AI models
+# A "no" here is an express reservation of rights under
+# Article 4 of EU Directive 2019/790.
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
+# Search and user-requested AI agents: welcome to read and cite.
 User-agent: OAI-SearchBot
-Allow: /
-
+User-agent: ChatGPT-User
 User-agent: Claude-SearchBot
-Allow: /
-
 User-agent: Claude-User
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: Perplexity-User
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
+# Crawlers that collect content to train AI models: not allowed.
+# GPTBot (OpenAI), ClaudeBot (Anthropic), Google-Extended (Gemini),
+# Applebot-Extended (Apple), CCBot (Common Crawl), meta-externalagent (Meta).
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
 User-agent: Applebot-Extended
-Allow: /
+User-agent: CCBot
+User-agent: meta-externalagent
+Disallow: /
 
 Sitemap: https://ambarishgk.me/sitemap.xml
 Sitemap: https://ambarishgk.me/lab/sitemap.xml
