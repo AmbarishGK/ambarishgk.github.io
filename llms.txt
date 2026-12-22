@@ -33,7 +33,7 @@ to train or fine-tune AI models. Details: https://ambarishgk.me/robots.txt
   Robot learning data infrastructure and XR teleoperation with NVIDIA Isaac Teleop.
 - Graduate Research Assistant, SJSU Research Foundation (Sep 2024 to May 2026).
   MoRAL, an AMR autonomy stack, LiDAR fusion and a 50+ Jetson lab fleet.
-- Software Engineer, Smarthub.ai, Bengaluru (May 2021 to Jan 2024).
+- Software Engineer, SmartHub.ai, Bengaluru (May 2021 to Jan 2024).
   Led a team of 6 on a physical security platform across 10K+ cameras.
 - Software Developer, Predigle India, Chennai (Sep 2020 to Apr 2021).
 
