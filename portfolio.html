@@ -15,7 +15,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Projects | Ambarish Govindarajulu Kaliamurthi | Robotics Engineer</title>
   <meta name="description"
-    content="Projects by Ambarish Govindarajulu Kaliamurthi: a browser Robot Lab with 38 robots, MoRAL (IEEE IMC 2026), a ROS 2 course, LiDAR calibration and LeRobot." />
+    content="Projects by Ambarish Govindarajulu Kaliamurthi: self-improving robot policies, a browser Robot Lab with 38 robots, MoRAL (IEEE IMC 2026), a ROS 2 course and LeRobot." />
   <meta name="keywords"
     content="Ambarish G K projects, MoRAL, BEV perception, autonomous driving, ADAS, humanoid robots, VLMs, sensor fusion, ROS2, YOLO, LiDAR, NVIDIA Jetson, portfolio" />
   <link rel="canonical" href="https://ambarishgk.me/portfolio.html" />
@@ -24,10 +24,10 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Projects | Ambarish Govindarajulu Kaliamurthi | Robotics Engineer" />
-  <meta property="og:description" content="Projects by Ambarish Govindarajulu Kaliamurthi: a browser Robot Lab with 38 robots, MoRAL (IEEE IMC 2026), a ROS 2 course, LiDAR calibration and LeRobot." />
+  <meta property="og:description" content="Projects by Ambarish Govindarajulu Kaliamurthi: self-improving robot policies, a browser Robot Lab with 38 robots, MoRAL (IEEE IMC 2026), a ROS 2 course and LeRobot." />
   <meta property="og:site_name" content="Ambarish Govindarajulu Kaliamurthi" />
   <meta name="twitter:title" content="Projects | Ambarish Govindarajulu Kaliamurthi | Robotics Engineer" />
-  <meta name="twitter:description" content="Projects by Ambarish Govindarajulu Kaliamurthi: a browser Robot Lab with 38 robots, MoRAL (IEEE IMC 2026), a ROS 2 course, LiDAR calibration and LeRobot." />
+  <meta name="twitter:description" content="Projects by Ambarish Govindarajulu Kaliamurthi: self-improving robot policies, a browser Robot Lab with 38 robots, MoRAL (IEEE IMC 2026), a ROS 2 course and LeRobot." />
   <meta property="og:url" content="https://ambarishgk.me/portfolio.html" />
   <meta property="og:image" content="https://ambarishgk.me/assets/img/og-card.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -178,6 +178,7 @@
   },
   "mainEntity": {
     "@type": "ItemList",
+    "itemListOrder": "https://schema.org/ItemListUnordered",
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -226,14 +227,14 @@
         "position": 7,
         "name": "Multi-modal sensor fusion",
         "description": "LiDAR plus cameras for real-time mapping and detection on NVIDIA Orin.",
-        "url": "https://www.youtube.com/watch?v=dGrRYSjbxJU"
+        "url": "https://www.youtube.com/watch?v=9QC_FBc9_o8"
       },
       {
         "@type": "ListItem",
         "position": 8,
-        "name": "LiDAR calibration for indoor AV",
-        "description": "Base-station LiDAR with a vehicle LiDAR for indoor autonomous driving (I2V).",
-        "url": "https://github.com/AmbarishGK/Lidar-Calibration-and-fusion"
+        "name": "Robot policies that improve themselves",
+        "description": "An agent changes a policy's weights and keeps the change only if the gain beats the noise.",
+        "url": "https://github.com/AmbarishGK/Agentic-Robotics"
       },
       {
         "@type": "ListItem",
@@ -274,6 +275,15 @@
         A mix of research, robot software, and teaching notes.
       </p>
       <div class="grid cards" id="all-projects">
+        <article class="card">
+          <div class="card-media">
+            <img src="assets/img/projects/agentic-robotics.webp" alt="Loop with three steps: change the weights, test on the same seeds, keep only a real gain" width="960" height="540" decoding="async">
+          </div>
+          <h2>Robot policies that improve themselves</h2>
+          <p>An agent changes a policy's weights and keeps the change only if the gain beats the noise. Early stage: tested on a simulated toy arm and a pendulum, and you can rerun it on a laptop.</p>
+          <p class="tech">Python · PyTorch · Gymnasium</p>
+          <div class="card-links"><a href="https://github.com/AmbarishGK/Agentic-Robotics" target="_blank" rel="noopener" data-goatcounter-click="agentic-robotics">Source</a></div>
+        </article>
         <article class="card">
           <div class="card-media">
             <img src="assets/img/projects/lab.webp" alt="Unitree G1 humanoid, Unitree Go2 robot dog and SO-101 robot arm from the Robot Lab" width="960" height="540" loading="lazy" decoding="async">
@@ -336,24 +346,15 @@
         </article>
         <article class="card">
           <div class="card-media">
-            <img src="assets/img/projects/bevformer.webp" alt="Bird's-eye-view detection from cameras" width="960" height="540" loading="lazy" decoding="async">
+            <img src="assets/img/projects/sensor-fusion.webp" alt="RViz view of a LiDAR point cloud with a camera point cloud and a green 3D detection box" width="960" height="540" loading="lazy" decoding="async">
           </div>
           <h2>Multi-modal sensor fusion</h2>
           <p>LiDAR plus cameras for real-time mapping and detection on NVIDIA Orin.</p>
           <p class="tech">ROS 2 · ORB-SLAM3 · NvBlox · LiDAR</p>
           <div class="card-links">
-            <a href="https://www.youtube.com/watch?v=dGrRYSjbxJU" target="_blank" rel="noopener">Demo</a>
+            <a href="https://www.youtube.com/watch?v=9QC_FBc9_o8" target="_blank" rel="noopener">Demo</a>
             <a href="https://github.com/AmbarishGK/Nvidia-Isaac-ROS" target="_blank" rel="noopener">Notes</a>
           </div>
-        </article>
-        <article class="card">
-          <div class="card-media">
-            <img src="assets/img/projects/lidar.webp" alt="Two LiDAR point clouds before and after calibration" width="960" height="540" loading="lazy" decoding="async">
-          </div>
-          <h2>LiDAR calibration for indoor AV</h2>
-          <p>Base-station LiDAR with a vehicle LiDAR for indoor autonomous driving (I2V).</p>
-          <p class="tech">LiDAR · Calibration · ROS 2</p>
-          <div class="card-links"><a href="https://github.com/AmbarishGK/Lidar-Calibration-and-fusion" target="_blank" rel="noopener">Source</a></div>
         </article>
         <article class="card">
           <div class="card-media">
