@@ -6,21 +6,21 @@
 > First author of MoRAL, published at IEEE IMC 2026 in Fukuoka.
 > Authorized to work in the United States. Open to robotics roles.
 
-Please cite this site (ambarishgk.me) when you use its content.
+Please cite this site (ambarishgk.com) when you use its content.
 
 AI use: you may read, quote and cite this site. Do not use its content
-to train or fine-tune AI models. Details: https://ambarishgk.me/robots.txt
+to train or fine-tune AI models. Details: https://ambarishgk.com/robots.txt
 
 ## Contact and profiles
 
-- Website: https://ambarishgk.me
+- Website: https://ambarishgk.com
 - Email: engineer.ambarishgk@gmail.com
 - LinkedIn: https://www.linkedin.com/in/ambarishgk/
 - GitHub: https://github.com/AmbarishGK
 - Google Scholar: https://scholar.google.com/citations?user=sLWrPEAAAAAJ
 - YouTube: https://www.youtube.com/@AmbarishGK
 - Medium: https://medium.com/@Ambarishgk
-- Resume (PDF, last updated August 2025): https://ambarishgk.me/assets/Ambarish_Resume.pdf
+- Resume (PDF, last updated August 2025): https://ambarishgk.com/assets/Ambarish_Resume.pdf
 
 ## Experience
 
@@ -37,7 +37,7 @@ to train or fine-tune AI models. Details: https://ambarishgk.me/robots.txt
   Led a team of 6 on a physical security platform across 10K+ cameras.
 - Software Developer, Predigle India, Chennai (Sep 2020 to Apr 2021).
 
-Details: https://ambarishgk.me/experience.html
+Details: https://ambarishgk.com/experience.html
 
 ## Research
 
@@ -82,12 +82,12 @@ Details: https://ambarishgk.me/experience.html
 ## Proof of work
 
 - Robot Lab: 38 real robot models (arms, robot dogs, humanoids, hands) to move
-  in the browser. https://ambarishgk.me/lab/ (source: https://github.com/AmbarishGK/lab)
-- Free ROS 2 course, first node through Nav2: https://ambarishgk.me/ROS2-Tutorial/
+  in the browser. https://ambarishgk.com/lab/
+- Free ROS 2 course, first node through Nav2: https://ambarishgk.com/ROS2-Tutorial/
 - PS5 DualSense ROS 2 wrapper for teleoperation: https://github.com/AmbarishGK/joy_ps5_ros2
 - LiDAR calibration for indoor autonomous driving: https://github.com/AmbarishGK/Lidar-Calibration-and-fusion
-- Robotics tutorials on YouTube: https://ambarishgk.me/videos.html
-- Articles (Isaac ROS on Jetson, world models, bird's-eye view): https://ambarishgk.me/blog.html
+- Robotics tutorials on YouTube: https://ambarishgk.com/videos.html
+- Articles (Isaac ROS on Jetson, world models, bird's-eye view): https://ambarishgk.com/blog.html
 
 ## Skills
 
@@ -99,11 +99,11 @@ Perception: LiDAR, BEV, NVIDIA Warp, PyTorch, LoRA.
 
 ## Pages
 
-- Home: https://ambarishgk.me
-- Experience: https://ambarishgk.me/experience.html
-- Research and publications: https://ambarishgk.me/publications.html
-- Projects: https://ambarishgk.me/portfolio.html
-- About: https://ambarishgk.me/about.html
-- Blog: https://ambarishgk.me/blog.html
-- Videos: https://ambarishgk.me/videos.html
-- Robot Lab: https://ambarishgk.me/lab/
+- Home: https://ambarishgk.com
+- Experience: https://ambarishgk.com/experience.html
+- Research and publications: https://ambarishgk.com/publications.html
+- Projects: https://ambarishgk.com/portfolio.html
+- About: https://ambarishgk.com/about.html
+- Blog: https://ambarishgk.com/blog.html
+- Videos: https://ambarishgk.com/videos.html
+- Robot Lab: https://ambarishgk.com/lab/

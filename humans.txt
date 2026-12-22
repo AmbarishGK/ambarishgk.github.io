@@ -3,7 +3,7 @@ Name: Ambarish Govindarajulu Kaliamurthi
 Also known as: Ambarish G K
 Role: Robotics Engineer
 Location: San Jose, California, United States
-Site: https://ambarishgk.me
+Site: https://ambarishgk.com
 Email: engineer.ambarishgk@gmail.com
 LinkedIn: https://www.linkedin.com/in/ambarishgk/
 GitHub: https://github.com/AmbarishGK
