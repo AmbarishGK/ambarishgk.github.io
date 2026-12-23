@@ -1,0 +1,18 @@
+# Cloudflare reads this file. 200 = show this file, 301 = moved.
+/ /index.html 200
+
+# Addresses without .html worked on GitHub Pages, so keep them working.
+/experience /experience.html 301
+/publications /publications.html 301
+/portfolio /portfolio.html 301
+/about /about.html 301
+/blog /blog.html 301
+/videos /videos.html 301
+
+# The lab and the ROS 2 course are published from their own repos.
+/lab /lab/ 301
+/ROS2-Tutorial /ROS2-Tutorial/ 301
+
+# This project's old GitHub Pages site is not moved, so send people to the repo.
+/Resume-AI-Agent https://github.com/AmbarishGK/Resume-AI-Agent 301
+/Resume-AI-Agent/* https://github.com/AmbarishGK/Resume-AI-Agent 301

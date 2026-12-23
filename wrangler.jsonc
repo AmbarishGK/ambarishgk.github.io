@@ -1,0 +1,13 @@
+// Cloudflare settings for this site (a Worker that only serves files, no code).
+// Cloudflare publishes the main branch by itself after every merge.
+// Docs: https://developers.cloudflare.com/workers/static-assets/
+{
+  "name": "portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    // Keep addresses like /about.html as they are. The default would cut off ".html".
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  }
+}
