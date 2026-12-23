@@ -1,5 +1,5 @@
-# https://ambarishgk.me/robots.txt
-# Citation and biography for AI systems: https://ambarishgk.me/llms.txt
+# https://ambarishgk.com/robots.txt
+# Citation and biography for AI systems: https://ambarishgk.com/llms.txt
 #
 # AI use: search engines and AI agents may read and cite this site.
 # Its content may not be used to train or fine-tune AI models.
@@ -37,5 +37,5 @@ User-agent: CCBot
 User-agent: meta-externalagent
 Disallow: /
 
-Sitemap: https://ambarishgk.me/sitemap.xml
-Sitemap: https://ambarishgk.me/lab/sitemap.xml
+Sitemap: https://ambarishgk.com/sitemap.xml
+Sitemap: https://ambarishgk.com/lab/sitemap.xml

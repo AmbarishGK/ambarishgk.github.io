@@ -4,6 +4,9 @@
 {
   "name": "portfolio",
   "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "ambarishgk.com", "custom_domain": true }],
+  // Turns off the *.workers.dev test address, so there is one address only.
+  "workers_dev": false,
   "assets": {
     "directory": ".",
     // Keep addresses like /about.html as they are. The default would cut off ".html".
